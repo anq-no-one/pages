@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore Piks coloring, preschool games, and music apps for young children.">
+  <meta name="theme-color" content="#f5ecff">
+  <title>Piks Kids Apps</title>
+  <link rel="canonical" href="https://anq-no-one.github.io/pages/piks/">
+  <link rel="icon" href="../assets/favicon-piks.jpg" type="image/jpeg">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #f5ecff;
+      color: #281b3f;
+      font: 1.0625rem/1.55 system-ui, sans-serif;
+    }
+    main, footer { width: min(69rem, calc(100% - 2rem)); margin-inline: auto; }
+    header { padding: clamp(2rem, 6vw, 5rem) 0 2rem; }
+    h1, h2 { line-height: 1.1; }
+    h1 { font-size: clamp(2.75rem, 8vw, 5.5rem); margin: 0; letter-spacing: -.055em; }
+    header p { max-width: 37rem; margin: .85rem 0 0; font-size: clamp(1rem, 2vw, 1.3rem); }
+    .apps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 1rem; }
+    article {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      background: #fff;
+      border: 1px solid #e2d1f3;
+      border-radius: 1.5rem;
+      padding: clamp(1.25rem, 3vw, 2rem);
+    }
+    .icon { width: 5.25rem; height: 5.25rem; border-radius: 1.1rem; object-fit: cover; background: #e9dcff; }
+    .music { display: grid; place-items: center; background: #ffe197; color: #503269; font-size: 3rem; }
+    h2 { font-size: 1.65rem; margin: 1rem 0 0; }
+    article p { margin: .65rem 0 1.15rem; }
+    .actions { display: flex; gap: .7rem; flex-wrap: wrap; align-items: center; margin-top: auto; }
+    .button {
+      display: inline-block;
+      color: #fff;
+      background: #6035a2;
+      padding: .55rem .8rem;
+      border-radius: .6rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    a { color: #51318a; text-underline-offset: .18em; }
+    a:hover { text-decoration: underline; }
+    a:focus-visible { outline: 3px solid #30115f; outline-offset: 4px; }
+    .status { font-size: .95rem; color: #5e4b73; }
+    footer { padding: 2rem 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Piks Kids Apps</h1>
+      <p>Color pictures, match shapes, and play music. Explore Piks apps for young children.</p>
+    </header>
+    <section class="apps" aria-label="Piks apps">
+      <article>
+        <img class="icon" src="../assets/app-icon-piks.jpg" width="84" height="84" alt="">
+        <h2>Piks Coloring</h2>
+        <p>Choose a picture and color it with pencils, brushes, crayons, or a tap.</p>
+        <div class="actions">
+          <a class="button" href="https://apps.apple.com/app/id6755656713" aria-label="Get Piks Coloring on the App Store">App Store</a>
+          <a href="../" aria-label="Explore Piks Coloring">About the app</a>
+        </div>
+      </article>
+      <article>
+        <img class="icon" src="../assets/kids-games/owlet.webp" width="84" height="84" alt="">
+        <h2>Piks Kids Games</h2>
+        <p>Match shapes, sort colors, and build toys one piece at a time.</p>
+        <div class="actions">
+          <a class="button" href="../kids-games" aria-label="Explore Piks Kids Games">About the app</a>
+        </div>
+      </article>
+      <article>
+        <span class="icon music" aria-hidden="true">♫</span>
+        <h2>Piks Piano</h2>
+        <p>Play a tune on the piano, try it on drums or bells, and tap along to a rhythm.</p>
+        <span class="actions status">App Store link coming later</span>
+      </article>
+    </section>
+  </main>
+  <footer>
+    <a href="https://www.youtube.com/@PiksKidsApps">Piks on YouTube</a>
+  </footer>
+</body>
+</html>
