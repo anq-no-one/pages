@@ -7,7 +7,7 @@ permalink: /piano-privacy
 
 # Baby Piano privacy policy
 
-Baby Piano lets children play instruments and make music with Piks the owl. Children can play without an account. The app does not show ads or track users.
+Baby Piano lets children play instruments and make music. Children can play without an account. The app does not show ads or track users.
 
 ## Settings on your device
 

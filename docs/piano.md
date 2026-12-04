@@ -1,13 +1,13 @@
 ---
 layout: legal
 piano: true
-title: "Baby Piano: Kids Music · Piks"
+title: "Baby Piano by Piks"
 permalink: /piano
 ---
 
 # Baby Piano
 
-Tap the colorful piano keys with Piks the owl. Try eight instruments, including drums, bells, and guitar. The instruments are free to play.
+Tap the colorful piano keys. Try eight instruments, including drums, bells, and guitar. The instruments are free to play.
 
 Follow the falling notes to play a song, explore farm sounds, or take turns tapping with the Kitchen Band. At bedtime, choose a lullaby and set a timer.
 
