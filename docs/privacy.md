@@ -6,7 +6,7 @@ description: Privacy Policy for Kids Coloring Games 2–8.
 
 # Privacy Policy for Kids Coloring Games 2–8
 
-Last updated: October 26, 2026
+Last updated: December 4, 2026
 
 Kids Coloring Games 2–8 is designed for children and families. We limit data collection to what is needed to operate, secure, and improve the app. We do not sell personal information, show third-party advertising, or track children across apps or websites.
 
@@ -21,9 +21,16 @@ Version 2.1 counts how the app is used so we can make it better for children. Un
 - sound and music settings;
 - save errors.
 
+From version 2.3.6, the app also counts how children play, so we can see which pictures and games they like and where they get stuck:
+- which themes, pictures and games are shown on screen and which one is picked, with a coarse screen position;
+- a picture, Puzzle or Matching Pairs is played, finished or played again, with the total play time, the number of strokes or moves, and coarse ranges for time and rounds; a picture is counted by its catalog name, and a game by its difficulty;
+- a round ends, with a coarse range for its time and its mistakes;
+- a mistake or a pause of 20 seconds, and what the child did next;
+- the child moves from one picture or game to another, and the game that ends a session.
+
 The app adds each event to a total in memory and sends only those totals, about once a minute, to our own server on Cloudflare Workers. The server rejects any data outside a fixed list of event names and values, does not record IP addresses or network headers, sets no cookies and keeps no request logs. It adds the totals up per app version and day, deletes them after 90 days, and once a day passes those daily totals to our analytics provider, PostHog (EU), without any person profile.
 
-The counts are grouped only into coarse buckets: days since first launch (same day, next day, 2–7, 8–30, 31+), phone or tablet, the app's display language, and session length ranges. The first-launch day used for the "days since first launch" bucket stays on the device; only the bucket is sent. Version 2.1 sends no advertising identifier, device identifier, installation identifier, user account, name, location, photos, drawings or precise time, and it does not track children across apps or websites. Turning analytics off stops counting immediately and discards counts not yet sent.
+Each total carries only names and values from the fixed list, the app version, a count, and, for play events, the sum of play seconds and strokes or moves across all the plays it counts. The counts are grouped only into coarse buckets: days since first launch (same day, next day, 2–7, 8–30, 31+), phone or tablet, the app's display language, and session length ranges. The first-launch day used for the "days since first launch" bucket stays on the device; only the bucket is sent. Version 2.1 sends no advertising identifier, device identifier, installation identifier, user account, name, location, photos, drawings or precise time, and it does not track children across apps or websites. Turning analytics off stops counting immediately and discards counts not yet sent.
 
 ## Version 2.0
 

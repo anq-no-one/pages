@@ -7,7 +7,7 @@ description: How Toddler Games: Piks handles data.
 
 # Toddler Games: Piks Privacy Policy
 
-Effective November 30, 2026.
+Effective December 4, 2026.
 
 ## The app
 
@@ -25,9 +25,10 @@ From version 1.0, the App Store version of the app counts how the games are used
 - a locked game is tapped, the Full Version offer is shown or closed;
 - the parent gate result, and the purchase result;
 - a play session starts or ends, with a coarse length range;
+- from version 1.0.1: which games are shown in the catalog and which one is picked, with a coarse screen position; a game or a game variant is played, finished or played again, with the total play time and the number of moves; a round ends, with coarse ranges for its time and mistakes; a pause of 20 seconds, and what the child did next; the child moves from one game to another;
 - the daily reminder permission result, and a reminder is opened.
 
-The app adds each event to a total in memory and sends only those totals to our own server on Cloudflare Workers. Each total has an event name from a fixed list, fixed values such as the game number, the app version, and a count. The app sends no name, account, advertising identifier, device identifier, installation identifier, location, photo, voice, or precise time.
+The app adds each event to a total in memory and sends only those totals to our own server on Cloudflare Workers. Each total has an event name from a fixed list, fixed values such as the game number or the variant name, the app version, a count, and, for play events, the sum of play seconds and moves across all the plays it counts. The app sends no name, account, advertising identifier, device identifier, installation identifier, location, photo, voice, or precise time.
 
 The server rejects all data that is not on the fixed list. It does not record IP addresses or network headers, sets no cookies, and keeps no request logs. It adds the totals up per app version and day and deletes them after 90 days. Once a day, it passes those daily totals to our analytics provider, [PostHog](https://posthog.com/privacy) (EU), without a person profile. We use the totals only to improve the games. We do not sell them or use them for advertising.
 
