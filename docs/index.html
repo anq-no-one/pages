@@ -27,7 +27,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&family=Rubik+One&display=swap">
-    <link rel="stylesheet" href="./assets/styles.css?v=6">
+    <link rel="stylesheet" href="./assets/styles.css?v=7">
+    <link rel="stylesheet" href="./assets/piks.css?v=1">
+    <script src="./assets/piks.js?v=1" defer></script>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -51,6 +53,9 @@
     <a class="skip-link" href="#main">Skip to content</a>
 
     <div class="sky">
+      <span class="drift a" aria-hidden="true"></span>
+      <span class="drift b" aria-hidden="true"></span>
+      <span class="drift c" aria-hidden="true"></span>
       <header class="site-header">
         <a class="brand" href="./" aria-label="Piks home">
           <img src="./assets/app-icon-piks.jpg" width="46" height="46" alt="">
@@ -116,7 +121,7 @@
     </section>
 
     <section id="play" class="section section-shell" aria-labelledby="play-title">
-      <div class="section-heading">
+      <div class="section-heading" data-reveal>
         <div>
           <p class="eyebrow on-paper"><span aria-hidden="true">✦</span> One app, four ways to play</p>
           <h2 id="play-title">Something lovely for every mood.</h2>
@@ -128,7 +133,7 @@
       </div>
 
       <div class="activity-grid">
-        <article class="activity-card">
+        <article data-reveal class="activity-card">
           <span class="tag">Color &amp; draw</span>
           <h3>Six tools, 70+ colors</h3>
           <p>Marker, pencil, brush, airbrush, fill and crayon. Flick the palette to find the perfect shade.</p>
@@ -140,7 +145,7 @@
             alt="A princess picture half colored, with the color palette and six drawing tools on the right"
           >
         </article>
-        <article class="activity-card pink">
+        <article data-reveal class="activity-card pink">
           <span class="tag">Pictures</span>
           <h3>300+ pictures to pick from</h3>
           <p>Dinosaurs, princesses, robots, sea friends and more, each in clear, thick outlines.</p>
@@ -152,7 +157,7 @@
             alt="A page of dinosaur pictures to choose from, framed in yellow"
           >
         </article>
-        <article class="activity-card blue">
+        <article data-reveal class="activity-card blue">
           <span class="tag">Puzzle</span>
           <h3>Jigsaw puzzles that fit</h3>
           <p>Drag colorful pieces into place and watch the whole picture come together.</p>
@@ -164,7 +169,7 @@
             alt="A butterfly and flowers jigsaw puzzle with pieces being placed"
           >
         </article>
-        <article class="activity-card orange">
+        <article data-reveal class="activity-card orange">
           <span class="tag">Matching Pairs</span>
           <h3>Flip, remember, match</h3>
           <p>A gentle memory game with friendly pictures and short rounds for small attention spans.</p>
@@ -181,7 +186,7 @@
 
     <section id="watch" class="video-section" aria-labelledby="watch-title">
       <div class="section-shell split">
-        <div class="split-copy">
+        <div class="split-copy" data-reveal>
           <p class="eyebrow on-paper"><span aria-hidden="true">●</span> 20 seconds of play</p>
           <h2 id="watch-title">Swipe, pick, color.</h2>
           <p>
@@ -211,7 +216,7 @@
 
     <section id="themes" class="sky themes" aria-labelledby="themes-title">
       <div class="section-shell">
-        <div class="section-heading">
+        <div class="section-heading" data-reveal>
           <div>
             <p class="eyebrow"><span aria-hidden="true">✦</span> Themes to explore</p>
             <h2 id="themes-title">Start free with Animals.</h2>
@@ -255,7 +260,7 @@
 
     <section class="section section-shell" aria-labelledby="winter-title">
       <div class="split reverse">
-        <div class="split-copy">
+        <div class="split-copy" data-reveal>
           <p class="eyebrow on-paper"><span aria-hidden="true">❄</span> New for the holidays</p>
           <h2 id="winter-title" class="winter">Snowmen, sleighs and stockings.</h2>
           <p>
@@ -264,7 +269,7 @@
           </p>
           <p>And on iPad, every picture gets a big, roomy canvas.</p>
         </div>
-        <div class="stack">
+        <div class="stack" data-reveal>
           <div class="device tablet">
             <img
               src="./assets/screens/ipad-christmas.webp"
@@ -289,7 +294,7 @@
 
     <section id="parents" class="parents-section" aria-labelledby="parents-title">
       <div class="section-shell split">
-        <div class="split-copy">
+        <div class="split-copy" data-reveal>
           <img class="parents-mascot" src="./assets/art/piks-artist.webp" width="600" height="640" loading="lazy" alt="">
           <p class="eyebrow on-paper"><span aria-hidden="true">♥</span> Thoughtful by design</p>
           <h2 id="parents-title">More calm. Less “can you help?”</h2>
@@ -299,21 +304,21 @@
           </p>
         </div>
         <div class="parent-benefits">
-          <article>
+          <article data-reveal>
             <span aria-hidden="true">🛡️</span>
             <div>
               <h3>Safe from distractions</h3>
               <p>No third-party ads and no social features. Purchases sit behind a parent gate, with no subscriptions.</p>
             </div>
           </article>
-          <article>
+          <article data-reveal>
             <span aria-hidden="true">✈️</span>
             <div>
               <h3>Ready for real life</h3>
               <p>Works offline for flights, car rides, waiting rooms and quiet time.</p>
             </div>
           </article>
-          <article>
+          <article data-reveal>
             <span aria-hidden="true">👆</span>
             <div>
               <h3>Easy for little fingers</h3>
@@ -325,7 +330,7 @@
     </section>
 
     <section class="trust-section section-shell" aria-label="Privacy and support">
-      <div class="trust-card privacy">
+      <div data-reveal class="trust-card privacy">
         <p class="eyebrow on-paper"><span aria-hidden="true">◌</span> Privacy first</p>
         <h2>Child-friendly play with clear parent controls.</h2>
         <p>
@@ -335,7 +340,7 @@
         </p>
         <a class="button" href="./privacy">Read the Privacy Policy</a>
       </div>
-      <div class="trust-card support">
+      <div data-reveal class="trust-card support">
         <p class="eyebrow"><span aria-hidden="true">✦</span> We’re here to help</p>
         <h2>Questions? Talk to a human.</h2>
         <p>Find quick answers or send us a message. We aim to respond within 48 hours.</p>
@@ -343,7 +348,53 @@
       </div>
     </section>
 
+    <section class="family" aria-labelledby="family-title">
+      <div class="section-shell">
+        <div class="section-heading" data-reveal>
+          <div>
+            <p class="eyebrow on-paper"><span aria-hidden="true">✦</span> More from Piks</p>
+            <h2 id="family-title">Play and music, too.</h2>
+          </div>
+          <p>The same owl and the same calm, ad-free play, in two more apps for little ones.</p>
+        </div>
+        <div class="family-grid two">
+          <article class="app-card games" data-reveal>
+            <header>
+              <img src="./assets/kids-games/icon.webp" width="72" height="72" loading="lazy" alt="">
+              <div>
+                <h3>Piks Games</h3>
+                <small>Ages 2–5 · Three games free</small>
+              </div>
+            </header>
+            <div class="device phone">
+              <img src="./assets/kids-games/screens/picnic-s.webp" width="760" height="350" loading="lazy" alt="Animals at a picnic table, each thinking of a snack">
+              <span class="glare" aria-hidden="true"></span>
+            </div>
+            <p>Feed animal friends, match shapes, sort colors and build a toy.</p>
+            <div class="actions"><a href="./kids-games">Meet Piks Games <span aria-hidden="true">→</span></a></div>
+          </article>
+          <article class="app-card piano" data-reveal>
+            <header>
+              <img src="./assets/piano-icon.png" width="72" height="72" loading="lazy" alt="">
+              <div>
+                <h3>Piks Piano</h3>
+                <small>Coming soon</small>
+              </div>
+            </header>
+            <div class="device phone">
+              <img src="./assets/piano/keys-s.webp" width="760" height="350" loading="lazy" alt="A purple dino at a rainbow piano on a stage">
+              <span class="glare" aria-hidden="true"></span>
+            </div>
+            <p>Eight free instruments, falling notes, farm sounds and lullabies.</p>
+            <div class="actions"><a href="./piano">Meet Piks Piano <span aria-hidden="true">→</span></a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section class="sky final-cta" aria-labelledby="cta-title">
+      <span class="drift a" aria-hidden="true"></span>
+      <span class="drift b" aria-hidden="true"></span>
       <div class="section-shell">
         <img class="icon" src="./assets/app-icon-piks.jpg" width="120" height="120" loading="lazy" alt="">
         <h2 id="cta-title">Make a little something wonderful.</h2>
@@ -371,6 +422,7 @@
           <a href="./privacy">Privacy</a>
           <a href="./terms">Terms</a>
           <a href="./support">Support</a>
+          <a href="./piks/">All Piks apps</a>
           <a href="https://apps.apple.com/app/id6755656713">App Store</a>
         </nav>
         <p>© 2026 Andrii Drobiazko</p>
