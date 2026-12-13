@@ -1,67 +1,295 @@
 ---
 permalink: /kids-games
 ---
+{% assign store = 'https://apps.apple.com/app/id6837685142' %}
+{% assign shots = '/assets/kids-games/screens/' | relative_url %}
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Toddler Games: Piks</title>
-  <meta name="description" content="Play shape puzzles, sort colors, and build toys in Toddler Games: Piks for iPhone and iPad.">
-  <link rel="icon" href="{{ '/assets/kids-games/owlet.webp' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/kids-games/site.css' | relative_url }}">
+  <title>Baby Games for Kids: Piks — Preschool Games for Toddlers</title>
+  <meta name="description" content="Hand-drawn preschool games for toddlers: feed animals, match shapes, sort colors, paint and build toys. Three games are free. No ads, works offline.">
+  <meta name="theme-color" content="#1f9e8c">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Baby Games for Kids: Piks">
+  <meta property="og:description" content="Hand-drawn preschool games for toddlers. No ads, works offline.">
+  <meta property="og:url" content="https://anq-no-one.github.io/pages/kids-games">
+  <meta property="og:image" content="https://anq-no-one.github.io/pages/assets/kids-games/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Three game scenes from Baby Games for Kids: Piks on iPhone">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://anq-no-one.github.io/pages/kids-games">
+  <link rel="icon" href="{{ '/assets/kids-games/icon.webp' | relative_url }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&family=Rubik+One&display=swap">
+  <link rel="stylesheet" href="{{ '/assets/styles.css' | relative_url }}?v=7">
+  <link rel="stylesheet" href="{{ '/assets/piks.css' | relative_url }}?v=1">
+  <script src="{{ '/assets/piks.js' | relative_url }}?v=1" defer></script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Baby Games for Kids: Piks",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "iOS",
+      "contentRating": "4+",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "url": "https://anq-no-one.github.io/pages/kids-games",
+      "downloadUrl": "{{ store }}"
+    }
+  </script>
 </head>
-<body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="wrap site-header">
-    <a class="brand" href="{{ '/kids-games' | relative_url }}">
-      <img width="40" height="40" src="{{ '/assets/kids-games/owlet.webp' | relative_url }}" alt="">
-      Toddler Games: Piks
-    </a>
-    <a href="{{ '/kids-games-support' | relative_url }}">Support</a>
-  </header>
-  <main id="main">
-    <section class="wrap hero">
-      <div class="hero-copy">
-        <h1>Play and learn with Piks</h1>
-        <p>Find a game in the tree. Match shapes, sort colors, and build toys at your own pace.</p>
-        <a class="button" href="#games">See the games</a>
+<body class="theme-games">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="sky">
+    <span class="drift a" aria-hidden="true"></span>
+    <span class="drift b" aria-hidden="true"></span>
+    <span class="drift c" aria-hidden="true"></span>
+    <header class="site-header">
+      <a class="brand" href="{{ '/kids-games' | relative_url }}" aria-label="Baby Games for Kids: Piks home">
+        <img src="{{ '/assets/kids-games/icon.webp' | relative_url }}" width="46" height="46" alt="">
+        <span>Piks Games</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="#games">Games</a>
+        <a href="#parents">For parents</a>
+        <a href="{{ '/piks/' | relative_url }}">All Piks apps</a>
+        <a class="nav-cta" href="{{ store }}">Get the app</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero section-shell">
+        <div class="hero-copy">
+          <p class="eyebrow"><span aria-hidden="true">✦</span> Preschool games for ages 2–5</p>
+          <h1>Play, sort<span class="line-two">and build.</span></h1>
+          <p class="hero-lede">
+            A whole tree of hand-drawn games. Feed animal friends, fit
+            shapes into a picture, sort colors and build a toy with Beaver.
+          </p>
+          <div class="hero-actions">
+            <a class="app-store-link" href="{{ store }}" aria-label="Download Baby Games for Kids: Piks on the App Store">
+              <img src="{{ '/assets/app-store-badge.svg' | relative_url }}" width="180" height="60" alt="">
+            </a>
+            <a class="text-link" href="#games">See the games <span aria-hidden="true">↓</span></a>
+          </div>
+          <ul class="quick-facts" aria-label="App highlights">
+            <li><strong>2–5</strong><span>years old</span></li>
+            <li><strong>3</strong><span>free to try</span></li>
+            <li><strong>0</strong><span>ads</span></li>
+          </ul>
+        </div>
+
+        <div class="fan" data-tilt>
+          <div class="device phone">
+            <img src="{{ shots }}workshop.webp" width="1434" height="660" alt="Beaver and a robot toy in the workshop, with parts to add">
+            <span class="glare" aria-hidden="true"></span>
+          </div>
+          <div class="device phone">
+            <img src="{{ shots }}shapes.webp" width="1434" height="660" alt="A picture of a kite with one shape still to fit">
+            <span class="glare" aria-hidden="true"></span>
+          </div>
+          <div class="device phone">
+            <img src="{{ shots }}picnic.webp" width="1434" height="660" alt="A mouse, a bunny and a fox at a picnic table, each thinking of a snack">
+            <span class="glare" aria-hidden="true"></span>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <section class="promise-strip" aria-label="Parent-friendly benefits">
+    <p><span class="check" aria-hidden="true">✓</span> No ads, ever</p>
+    <p><span class="check" aria-hidden="true">✓</span> Works offline</p>
+    <p><span class="check" aria-hidden="true">✓</span> No account needed</p>
+    <p><span class="check" aria-hidden="true">✓</span> One-time purchase</p>
+  </section>
+
+  <section id="games" class="section section-shell" aria-labelledby="games-title">
+    <div class="section-heading" data-reveal>
+      <div>
+        <p class="eyebrow on-paper"><span aria-hidden="true">✦</span> Pick a game from the tree</p>
+        <h2 id="games-title">Little worlds to play in.</h2>
       </div>
-      <img class="hero-art" width="512" height="512" src="{{ '/assets/kids-games/owlet.webp' | relative_url }}" alt="Piks, an orange owl in a teal vest, opens his wings">
-    </section>
-    <section class="wrap games" id="games" aria-labelledby="games-title">
-      <h2 id="games-title">Pick a game from the tree</h2>
-      <div class="game-grid">
-        <figure>
-          <img width="1050" height="484" loading="lazy" src="{{ '/assets/kids-games/02-picnic.webp' | relative_url }}" alt="Give each animal at the picnic the snack it wants.">
-          <figcaption>A picnic for friends</figcaption>
-        </figure>
-        <figure>
-          <img width="1050" height="484" loading="lazy" src="{{ '/assets/kids-games/03-shapes.webp' | relative_url }}" alt="Place colorful shapes in a picture.">
-          <figcaption>Picture shapes</figcaption>
-        </figure>
-        <figure>
-          <img width="1050" height="484" loading="lazy" src="{{ '/assets/kids-games/06-workshop.webp' | relative_url }}" alt="Put the parts of a toy together.">
-          <figcaption>Make a toy</figcaption>
-        </figure>
+      <p>
+        Picture cues show what to do next, so no reading is needed.
+        Children choose a game and play it again at their own pace.
+      </p>
+    </div>
+
+    <ul class="game-grid">
+      <li class="game-card" data-reveal>
+        <img src="{{ shots }}picnic-s.webp" width="760" height="350" loading="lazy" alt="Animals at a picnic table, each thinking of a snack">
+        <div><h3>Picnic</h3><p>Feed your animal friends the snack they want.</p></div>
+      </li>
+      <li class="game-card" data-reveal>
+        <img src="{{ shots }}workshop-s.webp" width="760" height="350" loading="lazy" alt="Beaver in the workshop with a robot toy">
+        <div><h3>Toy workshop</h3><p>Build a toy with Beaver, one piece at a time.</p></div>
+      </li>
+      <li class="game-card" data-reveal>
+        <img src="{{ shots }}wings-s.webp" width="760" height="350" loading="lazy" alt="A garden with a tree, a pond and bowls">
+        <div><h3>Animal homes</h3><p>Find a home for each animal in the garden.</p></div>
+      </li>
+      <li class="game-card" data-reveal>
+        <img src="{{ shots }}shapes-s.webp" width="760" height="350" loading="lazy" alt="A kite picture with shapes to place">
+        <div><h3>Shape picture</h3><p>Match the shapes and finish the picture.</p></div>
+      </li>
+      <li class="game-card" data-reveal>
+        <img src="{{ shots }}colors-s.webp" width="760" height="350" loading="lazy" alt="Three colored wardrobes with clothes to sort">
+        <div><h3>Color closet</h3><p>Sort the clothes into wardrobes by color.</p></div>
+      </li>
+      <li class="game-card" data-reveal>
+        <img src="{{ shots }}bath-s.webp" width="760" height="350" loading="lazy" alt="Three raccoons in bathtubs of different sizes">
+        <div><h3>Bath time</h3><p>Find the right size for each little raccoon.</p></div>
+      </li>
+      <li class="game-card" data-reveal>
+        <img src="{{ shots }}post-s.webp" width="760" height="350" loading="lazy" alt="A post box with triangle, circle and square slots">
+        <div><h3>Post office</h3><p>Mail each package through the slot that fits.</p></div>
+      </li>
+      <li class="game-card" data-reveal>
+        <img src="{{ shots }}paint-s.webp" width="760" height="350" loading="lazy" alt="A boat picture on an easel, ready to paint">
+        <div><h3>Painting</h3><p>Paint a picture with a friendly bee.</p></div>
+      </li>
+      <li class="game-card" data-reveal>
+        <img src="{{ shots }}cook-s.webp" width="760" height="350" loading="lazy" alt="A burger on a plate with ingredients to add">
+        <div><h3>Kitchen</h3><p>Follow the recipe step by step.</p></div>
+      </li>
+      <li class="game-card" data-reveal>
+        <img src="{{ shots }}harvest-s.webp" width="760" height="350" loading="lazy" alt="Pear, apple and plum trees with carts below">
+        <div><h3>Fruit harvest</h3><p>Sort the fruit into the right cart.</p></div>
+      </li>
+    </ul>
+  </section>
+
+  <section class="sky themes" aria-labelledby="reel-title">
+    <span class="drift a" aria-hidden="true"></span>
+    <span class="drift c" aria-hidden="true"></span>
+    <div class="section-shell">
+      <div class="section-heading" data-reveal>
+        <div>
+          <p class="eyebrow"><span aria-hidden="true">✎</span> Drawn by hand</p>
+          <h2 id="reel-title">Soft pencil art in every scene.</h2>
+        </div>
+        <p>Warm colors and friendly animals make each game feel like a picture book.</p>
       </div>
-    </section>
-    <section class="wrap parent-note" aria-labelledby="parent-title">
-      <h2 id="parent-title">For parents</h2>
-      <ul>
-        <li>Three free games</li>
-        <li>One purchase opens all the games.</li>
-        <li>Play offline. No ads or account.</li>
+    </div>
+    <div class="reel">
+      <ul class="reel-track">
+        <li><div class="device phone"><img src="{{ shots }}bath-s.webp" width="760" height="350" loading="lazy" alt="Bath time"></div></li>
+        <li><div class="device phone"><img src="{{ shots }}harvest-s.webp" width="760" height="350" loading="lazy" alt="Fruit harvest"></div></li>
+        <li><div class="device phone"><img src="{{ shots }}colors-s.webp" width="760" height="350" loading="lazy" alt="Color closet"></div></li>
+        <li><div class="device phone"><img src="{{ shots }}cook-s.webp" width="760" height="350" loading="lazy" alt="Kitchen"></div></li>
+        <li><div class="device phone"><img src="{{ shots }}wings-s.webp" width="760" height="350" loading="lazy" alt="Animal homes"></div></li>
+        <li><div class="device phone"><img src="{{ shots }}post-s.webp" width="760" height="350" loading="lazy" alt="Post office"></div></li>
       </ul>
-    </section>
-  </main>
-  <footer class="wrap site-footer">
-    <span>© 2026 Andrii Drobiazko</span>
-    <nav aria-label="Help and legal">
-      <a href="{{ '/kids-games-support' | relative_url }}">Support</a>
-      <a href="{{ '/kids-games-privacy' | relative_url }}">Privacy</a>
-      <a href="{{ '/kids-games-terms' | relative_url }}">Terms</a>
-    </nav>
+    </div>
+    <div class="reel-controls">
+      <button class="reel-toggle" type="button" hidden><span aria-hidden="true">❚❚</span><span>Pause the pictures</span></button>
+    </div>
+  </section>
+
+  <section class="section section-shell" aria-labelledby="ipad-title">
+    <div class="split reverse">
+      <div class="split-copy" data-reveal>
+        <p class="eyebrow on-paper"><span aria-hidden="true">▭</span> iPhone and iPad</p>
+        <h2 id="ipad-title" class="ipad">Big scenes for little hands.</h2>
+        <p>Every game fills the screen, with large pieces that are easy to drag on a phone and even easier on iPad.</p>
+      </div>
+      <div class="stack" data-reveal>
+        <div class="device tablet">
+          <img src="{{ shots }}picnic-ipad.webp" width="1376" height="1032" loading="lazy" alt="The picnic game on iPad">
+        </div>
+        <div class="device phone">
+          <img src="{{ shots }}paint-s.webp" width="760" height="350" loading="lazy" alt="The painting game on iPhone">
+          <span class="glare" aria-hidden="true"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="parents" class="parents-section" aria-labelledby="parents-title">
+    <div class="section-shell split">
+      <div class="split-copy" data-reveal>
+        <img class="parents-mascot" src="{{ '/assets/kids-games/owlet.webp' | relative_url }}" width="512" height="512" loading="lazy" alt="">
+        <p class="eyebrow on-paper"><span aria-hidden="true">♥</span> For parents</p>
+        <h2 id="parents-title">Calm play, no surprises.</h2>
+        <p>Try three games for free. One purchase in the parent area opens every game, with no subscription.</p>
+      </div>
+      <div class="parent-benefits">
+        <article data-reveal>
+          <span aria-hidden="true">🛡️</span>
+          <div>
+            <h3>No ads, no account</h3>
+            <p>Nothing pops up between games, and children never sign in.</p>
+          </div>
+        </article>
+        <article data-reveal>
+          <span aria-hidden="true">✈️</span>
+          <div>
+            <h3>Works offline</h3>
+            <p>Play on flights, car rides and in waiting rooms.</p>
+          </div>
+        </article>
+        <article data-reveal>
+          <span aria-hidden="true">👆</span>
+          <div>
+            <h3>Made for small fingers</h3>
+            <p>Big pieces, picture hints and gentle feedback help children play on their own.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="trust-section section-shell" aria-label="Privacy and support">
+    <div class="trust-card privacy" data-reveal>
+      <p class="eyebrow on-paper"><span aria-hidden="true">◌</span> Privacy first</p>
+      <h2>No personal data. No tracking.</h2>
+      <p>The app needs no account and shows no ads. Read exactly what it does and does not send.</p>
+      <a class="button" href="{{ '/kids-games-privacy' | relative_url }}">Read the Privacy Policy</a>
+    </div>
+    <div class="trust-card support" data-reveal>
+      <p class="eyebrow"><span aria-hidden="true">✦</span> We’re here to help</p>
+      <h2>Questions? Talk to a human.</h2>
+      <p>Find quick answers or send us a message.</p>
+      <a class="button green" href="{{ '/kids-games-support' | relative_url }}">Visit Support</a>
+    </div>
+  </section>
+
+  <section class="sky final-cta" aria-labelledby="cta-title">
+    <span class="drift a" aria-hidden="true"></span>
+    <span class="drift b" aria-hidden="true"></span>
+    <div class="section-shell">
+      <img class="icon" src="{{ '/assets/kids-games/icon.webp' | relative_url }}" width="120" height="120" loading="lazy" alt="">
+      <h2 id="cta-title">Climb the play tree.</h2>
+      <p>Three games are free. One purchase opens every game.</p>
+      <a class="app-store-link" href="{{ store }}" aria-label="Download Baby Games for Kids: Piks on the App Store">
+        <img src="{{ '/assets/app-store-badge.svg' | relative_url }}" width="180" height="60" loading="lazy" alt="">
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="section-shell footer-inner">
+      <div class="footer-brand">
+        <img src="{{ '/assets/kids-games/icon.webp' | relative_url }}" width="40" height="40" loading="lazy" alt="">
+        <div>
+          <strong>Baby Games for Kids: Piks</strong>
+          <span>Part of the <a href="{{ '/piks/' | relative_url }}">Piks family</a> of apps.</span>
+        </div>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="{{ '/kids-games-privacy' | relative_url }}">Privacy</a>
+        <a href="{{ '/kids-games-terms' | relative_url }}">Terms</a>
+        <a href="{{ '/kids-games-support' | relative_url }}">Support</a>
+        <a href="{{ store }}">App Store</a>
+      </nav>
+      <p>© 2026 Andrii Drobiazko</p>
+    </div>
   </footer>
 </body>
 </html>

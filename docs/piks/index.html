@@ -3,89 +3,131 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Explore Piks coloring, preschool games, and music apps for young children.">
-  <meta name="theme-color" content="#f5ecff">
-  <title>Piks Kids Apps</title>
+  <title>Piks Kids Apps — Coloring, Games and Piano</title>
+  <meta name="description" content="Calm, ad-free apps for young children: color pictures, play preschool games and make music with Piks.">
+  <meta name="theme-color" content="#3f8fd9">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Piks Kids Apps">
+  <meta property="og:description" content="Color, play and make music. Calm, ad-free apps for young children.">
+  <meta property="og:url" content="https://anq-no-one.github.io/pages/piks/">
+  <meta property="og:image" content="https://anq-no-one.github.io/pages/assets/og-family.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The three Piks app icons on a blue sky">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://anq-no-one.github.io/pages/piks/">
   <link rel="icon" href="../assets/favicon-piks.jpg" type="image/jpeg">
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      background: #f5ecff;
-      color: #281b3f;
-      font: 1.0625rem/1.55 system-ui, sans-serif;
-    }
-    main, footer { width: min(69rem, calc(100% - 2rem)); margin-inline: auto; }
-    header { padding: clamp(2rem, 6vw, 5rem) 0 2rem; }
-    h1, h2 { line-height: 1.1; }
-    h1 { font-size: clamp(2.75rem, 8vw, 5.5rem); margin: 0; letter-spacing: -.055em; }
-    header p { max-width: 37rem; margin: .85rem 0 0; font-size: clamp(1rem, 2vw, 1.3rem); }
-    .apps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 1rem; }
-    article {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-      background: #fff;
-      border: 1px solid #e2d1f3;
-      border-radius: 1.5rem;
-      padding: clamp(1.25rem, 3vw, 2rem);
-    }
-    .icon { width: 5.25rem; height: 5.25rem; border-radius: 1.1rem; object-fit: cover; background: #e9dcff; }
-    .music { display: grid; place-items: center; background: #ffe197; color: #503269; font-size: 3rem; }
-    h2 { font-size: 1.65rem; margin: 1rem 0 0; }
-    article p { margin: .65rem 0 1.15rem; }
-    .actions { display: flex; gap: .7rem; flex-wrap: wrap; align-items: center; margin-top: auto; }
-    .button {
-      display: inline-block;
-      color: #fff;
-      background: #6035a2;
-      padding: .55rem .8rem;
-      border-radius: .6rem;
-      font-weight: 700;
-      text-decoration: none;
-    }
-    a { color: #51318a; text-underline-offset: .18em; }
-    a:hover { text-decoration: underline; }
-    a:focus-visible { outline: 3px solid #30115f; outline-offset: 4px; }
-    .status { font-size: .95rem; color: #5e4b73; }
-    footer { padding: 2rem 0; }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&family=Rubik+One&display=swap">
+  <link rel="stylesheet" href="../assets/styles.css?v=7">
+  <link rel="stylesheet" href="../assets/piks.css?v=1">
+  <script src="../assets/piks.js?v=1" defer></script>
 </head>
 <body>
-  <main>
-    <header>
-      <h1>Piks Kids Apps</h1>
-      <p>Color pictures, match shapes, and play music. Explore Piks apps for young children.</p>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="sky">
+    <span class="drift a" aria-hidden="true"></span>
+    <span class="drift b" aria-hidden="true"></span>
+    <span class="drift c" aria-hidden="true"></span>
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="Piks Kids Apps home">
+        <img src="../assets/app-icon-piks.jpg" width="46" height="46" alt="">
+        <span>Piks</span>
+      </a>
     </header>
-    <section class="apps" aria-label="Piks apps">
-      <article>
-        <img class="icon" src="../assets/app-icon-piks.jpg" width="84" height="84" alt="">
-        <h2>Piks Coloring</h2>
-        <p>Choose a picture and color it with pencils, brushes, crayons, or a tap.</p>
-        <div class="actions">
-          <a class="button" href="https://apps.apple.com/app/id6755656713" aria-label="Get Piks Coloring on the App Store">App Store</a>
-          <a href="../" aria-label="Explore Piks Coloring">About the app</a>
-        </div>
-      </article>
-      <article>
-        <img class="icon" src="../assets/kids-games/owlet.webp" width="84" height="84" alt="">
-        <h2>Piks Kids Games</h2>
-        <p>Match shapes, sort colors, and build toys one piece at a time.</p>
-        <div class="actions">
-          <a class="button" href="../kids-games" aria-label="Explore Piks Kids Games">About the app</a>
-        </div>
-      </article>
-      <article>
-        <span class="icon music" aria-hidden="true">♫</span>
-        <h2>Piks Piano</h2>
-        <p>Play a tune on the piano, try it on drums or bells, and tap along to a rhythm.</p>
-        <span class="actions status">App Store link coming later</span>
-      </article>
+    <section class="hub-hero section-shell" aria-labelledby="hub-title">
+      <ul class="hub-icons" aria-hidden="true">
+        <li><img src="../assets/app-icon-piks.jpg" width="120" height="120" alt=""></li>
+        <li><img src="../assets/kids-games/icon.webp" width="120" height="120" alt=""></li>
+        <li><img src="../assets/piano-icon.png" width="120" height="120" alt=""></li>
+      </ul>
+      <h1 id="hub-title">Color, play<span class="line-two">and make music.</span></h1>
+      <p class="hero-lede">Calm, ad-free apps for young children, drawn by hand and made for little fingers.</p>
     </section>
+  </div>
+
+  <main id="main" class="hub-apps section-shell">
+    <div class="family-grid">
+      <article class="app-card" data-reveal>
+        <header>
+          <img src="../assets/app-icon-piks.jpg" width="72" height="72" alt="">
+          <div>
+            <h2 class="hub-name">Piks Coloring</h2>
+            <small>Ages 2–8 · 300+ pictures</small>
+          </div>
+        </header>
+        <div class="device phone">
+          <img src="../assets/screens/canvas.webp" width="1434" height="660" loading="lazy" alt="A princess picture half colored, with the palette and drawing tools">
+          <span class="glare" aria-hidden="true"></span>
+        </div>
+        <p>Choose a picture and color it with pencils, brushes, crayons or a tap. Puzzles and matching pairs too.</p>
+        <div class="actions">
+          <a class="app-store-link" href="https://apps.apple.com/app/id6755656713" aria-label="Get Piks Coloring on the App Store">
+            <img src="../assets/app-store-badge.svg" width="150" height="50" alt="">
+          </a>
+          <a href="../">About the app</a>
+        </div>
+      </article>
+
+      <article class="app-card games" data-reveal>
+        <header>
+          <img src="../assets/kids-games/icon.webp" width="72" height="72" alt="">
+          <div>
+            <h2 class="hub-name">Piks Games</h2>
+            <small>Ages 2–5 · Three games free</small>
+          </div>
+        </header>
+        <div class="device phone">
+          <img src="../assets/kids-games/screens/workshop-s.webp" width="760" height="350" loading="lazy" alt="Beaver building a robot toy in the workshop">
+          <span class="glare" aria-hidden="true"></span>
+        </div>
+        <p>Feed animal friends, match shapes, sort colors and build a toy one piece at a time.</p>
+        <div class="actions">
+          <a class="app-store-link" href="https://apps.apple.com/app/id6837685142" aria-label="Get Baby Games for Kids: Piks on the App Store">
+            <img src="../assets/app-store-badge.svg" width="150" height="50" alt="">
+          </a>
+          <a href="../kids-games">About the app</a>
+        </div>
+      </article>
+
+      <article class="app-card piano" data-reveal>
+        <header>
+          <img src="../assets/piano-icon.png" width="72" height="72" alt="">
+          <div>
+            <h2 class="hub-name">Piks Piano</h2>
+            <small>Eight free instruments</small>
+          </div>
+        </header>
+        <div class="device phone">
+          <img src="../assets/piano/keys-s.webp" width="760" height="350" loading="lazy" alt="A purple dino at a rainbow piano on a stage">
+          <span class="glare" aria-hidden="true"></span>
+        </div>
+        <p>Play a tune on the piano, try it on drums or bells, follow the falling notes and listen to lullabies.</p>
+        <div class="actions">
+          <span class="status">Coming soon to the App Store</span>
+          <a href="../piano">About the app</a>
+        </div>
+      </article>
+    </div>
   </main>
+
   <footer>
-    <a href="https://www.youtube.com/@PiksKidsApps">Piks on YouTube</a>
+    <div class="section-shell footer-inner">
+      <div class="footer-brand">
+        <img src="../assets/app-icon-piks.jpg" width="40" height="40" loading="lazy" alt="">
+        <div>
+          <strong>Piks Kids Apps</strong>
+          <span>Made for curious little minds.</span>
+        </div>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="https://www.youtube.com/@PiksKidsApps">Piks on YouTube</a>
+        <a href="../support">Support</a>
+      </nav>
+      <p>© 2026 Andrii Drobiazko</p>
+    </div>
   </footer>
 </body>
 </html>

@@ -1,21 +1,21 @@
 ---
 layout: legal
 kids_games: true
-title: "Toddler Games: Piks Terms of Use"
-description: Terms for playing and buying Toddler Games: Piks.
+title: "Baby Games for Kids: Piks Terms of Use"
+description: Terms for playing and buying Baby Games for Kids: Piks.
 ---
 
-# Toddler Games: Piks Terms of Use
+# Baby Games for Kids: Piks Terms of Use
 
 Effective November 27, 2026.
 
 ## The app
 
-Toddler Games: Piks is for children and families. Parents or guardians supervise purchases and manage access for their children. Apple’s [Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) applies to the app.
+Baby Games for Kids: Piks is for children and families. Parents or guardians supervise purchases and manage access for their children. Apple’s [Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) applies to the app.
 
 ## Games and purchases
 
-Three games are free. The Full Version is a one-time purchase that opens all games in Toddler Games: Piks. It does not renew. It applies only to this app.
+Three games are free. The Full Version is a one-time purchase that opens all games in Baby Games for Kids: Piks. It does not renew. It applies only to this app.
 
 Apple shows the price in your currency and processes the payment. To restore a purchase, use the Apple Account you used to buy it. In the app, open Parents and select Restore purchases. For payment and refund questions, contact [Apple Support](https://support.apple.com/billing).
 
