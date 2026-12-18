@@ -23,15 +23,18 @@ permalink: /piano
   <link rel="icon" href="{{ '/assets/piano-icon.png' | relative_url }}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&family=Rubik+One&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@600;700;800;900&display=swap">
   <link rel="stylesheet" href="{{ '/assets/styles.css' | relative_url }}?v=7">
   <link rel="stylesheet" href="{{ '/assets/piks.css' | relative_url }}?v=1">
+  <link rel="stylesheet" href="{{ '/assets/clay.css' | relative_url }}?v=1">
   <script src="{{ '/assets/piks.js' | relative_url }}?v=1" defer></script>
 </head>
 <body class="theme-piano">
   <a class="skip-link" href="#main">Skip to content</a>
 
   <div class="sky">
+      <img class="cloud-clay left" src="{{ '/assets/clay/cloud-big.webp' | relative_url }}" width="360" height="223" alt="" aria-hidden="true">
+      <img class="cloud-clay right" src="{{ '/assets/clay/cloud-small.webp' | relative_url }}" width="260" height="167" alt="" aria-hidden="true">
     <div class="notes" aria-hidden="true"><span>♪</span><span>♫</span><span>♩</span><span>♪</span><span>♫</span></div>
     <header class="site-header">
       <a class="brand" href="{{ '/piano' | relative_url }}" aria-label="Baby Piano for Kids: Piks home">
@@ -41,7 +44,7 @@ permalink: /piano
       <nav aria-label="Primary navigation">
         <a href="#instruments">Instruments</a>
         <a href="#play">Ways to play</a>
-        <a class="nav-cta" href="{{ '/piks/' | relative_url }}">All Piks apps</a>
+        <a class="nav-cta" href="{{ '/' | relative_url }}">All Piks apps</a>
       </nav>
     </header>
 
@@ -184,7 +187,7 @@ permalink: /piano
         <img src="{{ '/assets/piano-icon.png' | relative_url }}" width="40" height="40" loading="lazy" alt="">
         <div>
           <strong>Baby Piano for Kids: Piks</strong>
-          <span>Part of the <a href="{{ '/piks/' | relative_url }}">Piks family</a> of apps.</span>
+          <span>Part of the <a href="{{ '/' | relative_url }}">Piks family</a> of apps.</span>
         </div>
       </div>
       <nav class="footer-links" aria-label="Footer">

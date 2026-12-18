@@ -7,7 +7,7 @@
   {% assign link_prefix = '/kids-games-' %}
   {% assign icon = '/assets/kids-games/icon.webp' %}
 {% else %}
-  {% assign app_home = '/' %}
+  {% assign app_home = '/coloring' %}
   {% assign link_prefix = '/' %}
   {% assign icon = '/assets/app-icon-piks.jpg' %}
 {% endif %}
@@ -22,9 +22,10 @@
     <link rel="icon" type="image/jpeg" sizes="100x100" href="{{ '/assets/favicon-piks.jpg' | relative_url }}">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&family=Rubik+One&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@600;700;800;900&display=swap">
     <link rel="stylesheet" href="{{ '/assets/styles.css' | relative_url }}?v=7">
     <link rel="stylesheet" href="{{ '/assets/piks.css' | relative_url }}?v=1">
+    <link rel="stylesheet" href="{{ '/assets/clay.css' | relative_url }}?v=1">
   </head>
   <body class="legal-page{% if page.piano %} theme-piano{% elsif page.kids_games %} theme-games{% endif %}">
     <a class="skip-link" href="#main">Skip to content</a>

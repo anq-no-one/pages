@@ -1,0 +1,172 @@
+:root {
+  --display: "Baloo 2", ui-rounded, "Arial Rounded MT Bold", sans-serif;
+  --ink: #33261E;
+  --ink-soft: #5E4C40;
+  --paper: #FFFDF7;
+  --lift: 0 2px 0 #EDE6D6, 0 14px 22px -12px rgba(60, 40, 20, .38);
+  --spring: cubic-bezier(.3, 1.6, .5, 1);
+}
+
+body {
+  background-color: var(--paper);
+  background-image: radial-gradient(#EADFCB 1.5px, transparent 1.6px);
+  background-size: 28px 28px;
+}
+
+.toon,
+h1,
+h2 {
+  font-weight: 800;
+  letter-spacing: 0;
+  -webkit-text-stroke: 0;
+  text-shadow: none;
+}
+
+h1 {
+  color: #fff;
+  text-shadow: 0 4px 0 rgba(40, 30, 20, .28);
+}
+
+h1 .line-two {
+  color: #FFF2B8;
+}
+
+h2 {
+  color: var(--ink);
+}
+
+.sky h2,
+.final-cta h2 {
+  color: #fff;
+  text-shadow: 0 3px 0 rgba(40, 30, 20, .22);
+}
+
+.split-copy h2.winter,
+.split-copy h2.ipad,
+.parents-section h2 {
+  color: var(--ink);
+}
+
+.trust-card.privacy h2,
+.trust-card.support h2 {
+  -webkit-text-stroke: 0;
+}
+
+.sky .cloud-clay {
+  position: absolute;
+  z-index: 0;
+  pointer-events: none;
+  width: clamp(110px, 14vw, 210px);
+  animation: clay-drift 18s ease-in-out infinite alternate;
+}
+
+.sky .cloud-clay.left {
+  bottom: 18px;
+  left: 3%;
+}
+
+.sky .cloud-clay.right {
+  top: 90px;
+  right: 4%;
+  width: clamp(80px, 10vw, 150px);
+  animation-duration: 23s;
+}
+
+.brand span {
+  font-family: var(--display);
+  font-weight: 800;
+}
+
+.quick-facts li,
+.promise-strip p,
+.activity-card,
+.parent-benefits article,
+.trust-card,
+.app-card {
+  border: 8px solid #fff;
+  box-shadow: var(--lift);
+  transition: transform .4s var(--spring);
+}
+
+.quick-facts li:nth-child(odd),
+.activity-card:nth-child(odd),
+.parent-benefits article:nth-child(even),
+.trust-card:first-child {
+  transform: rotate(-1.2deg);
+}
+
+.quick-facts li:nth-child(even),
+.activity-card:nth-child(even),
+.parent-benefits article:nth-child(odd),
+.trust-card:last-child {
+  transform: rotate(1deg);
+}
+
+.activity-card:hover,
+.parent-benefits article:hover,
+.trust-card:hover,
+.app-card:hover {
+  transform: translateY(-6px) rotate(0);
+}
+
+.quick-facts strong {
+  font-family: var(--display);
+}
+
+.button,
+.button.green {
+  border: 5px solid #fff;
+  box-shadow: 0 12px 18px -10px rgba(60, 40, 20, .5);
+  transition: transform .2s var(--spring);
+}
+
+.button:hover {
+  animation: clay-squish .55s var(--spring);
+}
+
+.parents-mascot,
+.hero-mascot {
+  filter: drop-shadow(0 14px 12px rgba(60, 40, 20, .25));
+  animation: clay-bob 4s ease-in-out infinite;
+}
+
+.parents-mascot.clay {
+  width: clamp(140px, 16vw, 200px);
+  height: auto;
+  border-radius: 0;
+  box-shadow: none;
+  background: none;
+}
+
+.family-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 800;
+}
+
+@keyframes clay-drift {
+  from { transform: translateX(-30px); }
+  to { transform: translateX(30px); }
+}
+
+@keyframes clay-bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+@keyframes clay-squish {
+  0% { transform: scale(1); }
+  35% { transform: scale(.92, 1.07); }
+  65% { transform: scale(1.06, .95); }
+  100% { transform: scale(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sky .cloud-clay,
+  .parents-mascot,
+  .hero-mascot,
+  .button:hover {
+    animation: none;
+  }
+}
