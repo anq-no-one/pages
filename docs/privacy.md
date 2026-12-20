@@ -6,9 +6,20 @@ description: Privacy Policy for Kids Coloring Games 2–8.
 
 # Privacy Policy for Kids Coloring Games 2–8
 
-Last updated: December 4, 2026
+Last updated: December 20, 2026
 
 Kids Coloring Games 2–8 is designed for children and families. We limit data collection to what is needed to operate, secure, and improve the app. We do not sell personal information, show third-party advertising, or track children across apps or websites.
+
+## Version 2.3.9 and Later
+
+From version 2.3.9, the app no longer sends phone or tablet or the app's display language. It also counts:
+- the launch intro is finished or skipped; the daily reminder is asked, allowed, refused or opened; the app is opened, from a reminder or not;
+- each step of the offer for Theme Packs and the Full Version: shown, Buy or Restore tapped, the parent gate opened, passed, failed or cancelled, whether the child tried to solve the gate, and the purchase or restore result;
+- the rating prompt is shown.
+
+The app keeps a small record in its own storage on the device: the day it was first opened, how many times it was opened, the total play time, and which of these steps the device has reached: installed, first picture or game finished, offer seen, Buy tapped, parent gate passed, purchase made, opened again the next day, within the first week, or within the first month.
+
+This record is not sent. When the device reaches a step for the first time, the app adds 1 to the daily total for that step, with the days since the first launch as a range. When a purchase is made, the app adds 1 to a total with the number of sessions and the play time before it, both as coarse ranges. Some totals also carry the days-since-first-launch range and which purchases are unlocked (none, a Theme Pack, or the Full Version). These are the same daily totals as below, with no identifier, so we cannot link one device's steps to each other or to a person. Turning analytics off stops counting and sending; the on-device record stays on the device until the app is deleted.
 
 ## Version 2.1 and Later
 
