@@ -1,0 +1,199 @@
+---
+permalink: /cooking
+---
+{% assign shots = '/assets/cooking/' | relative_url %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Piks Cooking — A Kitchen Game for Little Ones</title>
+  <meta name="description" content="Cook with a red panda chef: ten kitchens and 98 recipes for children 5 and under, with no ads, losing or timers.">
+  <meta name="theme-color" content="#3f8fd9">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Piks Cooking">
+  <meta property="og:description" content="Cook with a red panda chef. Ten kitchens, 98 recipes, no ads.">
+  <meta property="og:url" content="https://anq-no-one.github.io/pages/cooking">
+  <meta property="og:image" content="https://anq-no-one.github.io/pages/assets/cooking/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A red panda chef and a tiger in the burger kitchen">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://anq-no-one.github.io/pages/cooking">
+  <link rel="icon" href="{{ '/assets/cooking/icon.webp' | relative_url }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wghtmenu.webp600;800&family=Nunito:wghtmenu.webp600;700;800;900&display=swap">
+  <link rel="stylesheet" href="{{ '/assets/styles.css' | relative_url }}?v=7">
+  <link rel="stylesheet" href="{{ '/assets/piks.css' | relative_url }}?v=1">
+  <link rel="stylesheet" href="{{ '/assets/clay.css' | relative_url }}?v=1">
+  <script src="{{ '/assets/piks.js' | relative_url }}?v=1" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="sky">
+      <img class="cloud-clay left" src="{{ '/assets/clay/cloud-big.webp' | relative_url }}" width="360" height="223" alt="" aria-hidden="true">
+      <img class="cloud-clay right" src="{{ '/assets/clay/cloud-small.webp' | relative_url }}" width="260" height="167" alt="" aria-hidden="true">
+    <header class="site-header">
+      <a class="brand" href="{{ '/cooking' | relative_url }}" aria-label="Piks Cooking home">
+        <img src="{{ '/assets/cooking/icon.webp' | relative_url }}" width="46" height="46" alt="">
+        <span>Piks Cooking</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="#kitchens">Kitchens</a>
+        <a href="#play">For little ones</a>
+        <a class="nav-cta" href="{{ '/' | relative_url }}">All Piks apps</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero section-shell">
+        <div class="hero-copy">
+          <p class="eyebrow"><span aria-hidden="true">✦</span> For children 5 and under</p>
+          <h1>Aprons on.<span class="line-two">Let’s cook.</span></h1>
+          <p class="hero-lede">
+            A red panda chef and hungry animal guests wait in ten kitchens with 98 recipes.
+            Nobody loses and nothing is timed.
+          </p>
+          <div class="hero-actions">
+            <p class="badge-soon"><span class="dot" aria-hidden="true"></span> Coming soon to the App Store</p>
+          </div>
+          <ul class="quick-facts" aria-label="App highlights">
+            <li><strong>10</strong><span>kitchens</span></li>
+            <li><strong>98</strong><span>recipes</span></li>
+            <li><strong>0</strong><span>ads</span></li>
+          </ul>
+        </div>
+
+        <div class="fan" data-tilt>
+          <div class="device phone">
+            <img src="{{ shots }}menu.webp" width="1100" height="508" alt="A counter full of breakfast dishes to choose from">
+            <span class="glare" aria-hidden="true"></span>
+          </div>
+          <div class="device phone">
+            <img src="{{ shots }}kitchens.webp" width="1100" height="508" alt="A pizza, an ice cream sundae and a burger on the kitchen counter">
+            <span class="glare" aria-hidden="true"></span>
+          </div>
+          <div class="device phone">
+            <img src="{{ shots }}burger.webp" width="1100" height="508" alt="A tiger waits while the red panda chef helps to stack a burger">
+            <span class="glare" aria-hidden="true"></span>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <section class="promise-strip" aria-label="Parent-friendly benefits">
+    <p><span class="check" aria-hidden="true">✓</span> No ads, ever</p>
+    <p><span class="check" aria-hidden="true">✓</span> No account needed</p>
+    <p><span class="check" aria-hidden="true">✓</span> Works offline</p>
+    <p><span class="check" aria-hidden="true">✓</span> Parent-gated purchases</p>
+  </section>
+
+  <section id="kitchens" class="section section-shell" aria-labelledby="kitchens-title">
+    <div class="section-heading" data-reveal>
+      <div>
+        <p class="eyebrow on-paper"><span aria-hidden="true">✦</span> Ten kitchens, 98 recipes</p>
+        <h2 id="kitchens-title">What shall we make today?</h2>
+      </div>
+      <p>The pizzeria and the ice cream parlour are free. One one-time purchase opens the other eight.</p>
+    </div>
+    <ul class="instrument-row" data-reveal>
+      <li><span aria-hidden="true">🍕</span>Pizzeria</li>
+      <li><span aria-hidden="true">🍨</span>Ice cream</li>
+      <li><span aria-hidden="true">🍔</span>Burgers</li>
+      <li><span aria-hidden="true">🥞</span>Pancakes</li>
+      <li><span aria-hidden="true">🍩</span>Bakery</li>
+      <li><span aria-hidden="true">🥤</span>Smoothies</li>
+      <li><span aria-hidden="true">🌮</span>Tacos</li>
+      <li><span aria-hidden="true">🍣</span>Sushi</li>
+      <li><span aria-hidden="true">🍝</span>Pasta</li>
+      <li><span aria-hidden="true">🍳</span>Breakfast</li>
+    </ul>
+  </section>
+
+  <section id="play" class="sky themes" aria-labelledby="play-title">
+    <div class="section-shell">
+      <div class="section-heading" data-reveal>
+        <div>
+          <p class="eyebrow"><span aria-hidden="true">✦</span> For little ones</p>
+          <h2 id="play-title">Calm cooking, no rush.</h2>
+        </div>
+        <p>Made for children 5 and under, on iPhone and iPad.</p>
+      </div>
+      <div class="mode-grid">
+        <article data-reveal>
+          <span aria-hidden="true">🍕</span>
+          <h3>Step by step</h3>
+          <p>Knead, spread, sprinkle, stir, bake and stack with one finger.</p>
+        </article>
+        <article data-reveal>
+          <span aria-hidden="true">💛</span>
+          <h3>No losing, no timers</h3>
+          <p>Children play at their own pace.</p>
+        </article>
+        <article data-reveal>
+          <span aria-hidden="true">✈️</span>
+          <h3>Works offline</h3>
+          <p>Take it on a flight, a car ride or to a waiting room.</p>
+        </article>
+        <article data-reveal>
+          <span aria-hidden="true">🔒</span>
+          <h3>No surprises</h3>
+          <p>No ads, no subscription and no account.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-shell" aria-labelledby="ipad-title">
+    <div class="split reverse">
+      <div class="split-copy" data-reveal>
+        <p class="eyebrow on-paper"><span aria-hidden="true">▭</span> iPhone and iPad</p>
+        <h2 id="ipad-title" class="ipad">The guest eats what you made.</h2>
+        <p>Play on iPhone and iPad. The app works without an internet connection.</p>
+      </div>
+      <div data-reveal>
+        <div class="device phone">
+          <img src="{{ shots }}smoothie.webp" width="1100" height="508" loading="lazy" alt="The penguin drinks the smoothie the child made">
+          <span class="glare" aria-hidden="true"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="trust-section section-shell" aria-label="Purchases, privacy and support">
+    <div class="trust-card privacy" data-reveal>
+      <p class="eyebrow on-paper"><span aria-hidden="true">◌</span> Clear for parents</p>
+      <h2>Free to start. One-time unlock.</h2>
+      <p>The pizzeria and the ice cream parlour are free. One purchase opens the other eight kitchens, with Family Sharing and no subscription. Purchases need a grown-up.</p>
+      <a class="button" href="{{ '/cooking-privacy' | relative_url }}">Read the Privacy Policy</a>
+    </div>
+    <div class="trust-card support" data-reveal>
+      <p class="eyebrow"><span aria-hidden="true">✦</span> We’re here to help</p>
+      <h2>Questions? Talk to a human.</h2>
+      <p>Find quick answers or send us a message.</p>
+      <a class="button green" href="{{ '/cooking-support' | relative_url }}">Visit Support</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="section-shell footer-inner">
+      <div class="footer-brand">
+        <img src="{{ '/assets/cooking/icon.webp' | relative_url }}" width="40" height="40" loading="lazy" alt="">
+        <div>
+          <strong>Piks Cooking</strong>
+          <span>Part of the <a href="{{ '/' | relative_url }}">Piks family</a> of apps.</span>
+        </div>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="{{ '/cooking-privacy' | relative_url }}">Privacy</a>
+        <a href="{{ '/cooking-terms' | relative_url }}">Terms</a>
+        <a href="{{ '/cooking-support' | relative_url }}">Support</a>
+      </nav>
+      <p>© 2026 Andrii Drobiazko</p>
+    </div>
+  </footer>
+</body>
+</html>

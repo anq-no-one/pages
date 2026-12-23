@@ -6,6 +6,10 @@
   {% assign app_home = '/flight' %}
   {% assign link_prefix = '/flight-' %}
   {% assign icon = '/assets/flight/icon.webp' %}
+{% elsif page.cooking %}
+  {% assign app_home = '/cooking' %}
+  {% assign link_prefix = '/cooking-' %}
+  {% assign icon = '/assets/cooking/icon.webp' %}
 {% elsif page.kids_games %}
   {% assign app_home = '/kids-games' %}
   {% assign link_prefix = '/kids-games-' %}
@@ -20,7 +24,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>{{ page.title }}{% if page.kids_games != true and page.piano != true and page.flight != true %} — Kids Coloring Book Games: Piks{% endif %}</title>
+    <title>{{ page.title }}{% if page.kids_games != true and page.piano != true and page.flight != true and page.cooking != true %} — Kids Coloring Book Games: Piks{% endif %}</title>
     <meta name="description" content="{{ page.description | default: page.title }}">
     <meta name="theme-color" content="#3f8fd9">
     <link rel="icon" type="image/jpeg" sizes="100x100" href="{{ '/assets/favicon-piks.jpg' | relative_url }}">
