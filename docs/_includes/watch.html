@@ -1,0 +1,12 @@
+<section id="watch" class="video-section" aria-labelledby="watch-title">
+  <div class="section-shell">
+    <div class="section-heading" data-reveal>
+      <div>
+        <p class="eyebrow on-paper"><span aria-hidden="true">▶</span> See it in action</p>
+        <h2 id="watch-title">{{ include.title }}</h2>
+      </div>
+      <p>{{ include.text }}</p>
+    </div>
+    <div class="device phone wide" data-reveal>{% include video.html app=include.app %}</div>
+  </div>
+</section>

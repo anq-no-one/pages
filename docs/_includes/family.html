@@ -1,0 +1,25 @@
+<section class="family" aria-labelledby="family-title">
+  <div class="section-shell">
+    <div class="section-heading" data-reveal>
+      <div>
+        <p class="eyebrow on-paper"><span aria-hidden="true">✦</span> More from Piks</p>
+        <h2 id="family-title">Meet the rest of the family.</h2>
+      </div>
+      <p>The same calm, ad-free play in four more apps for little ones.</p>
+    </div>
+    <div class="family-grid">
+      {% for card in site.data.apps %}{% unless card.key == include.app %}
+      <article class="app-card" data-reveal>
+        <header>
+          <img src="{{ card.icon | relative_url }}" width="64" height="64" loading="lazy" alt="">
+          <h3>{{ card.name }}</h3>
+        </header>
+        <img class="shot" src="{{ card.shot | relative_url }}" width="760" height="350" loading="lazy" alt="{{ card.shot_alt }}">
+        <small>{% if card.live %}{{ card.note }}{% else %}Coming soon{% endif %}</small>
+        <p>{{ card.pitch }}</p>
+        <a href="{{ '/' | append: card.key | relative_url }}">Meet {{ card.name }} <span aria-hidden="true">→</span></a>
+      </article>
+      {% endunless %}{% endfor %}
+    </div>
+  </div>
+</section>

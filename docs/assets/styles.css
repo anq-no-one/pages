@@ -533,15 +533,10 @@ h3 {
 }
 
 .theme-row .toon {
-  color: var(--lilac);
+  color: var(--cloud);
   font-size: clamp(1.05rem, 1.9vw, 1.45rem);
+  text-shadow: 0 2px 0 rgba(40, 30, 20, 0.28);
 }
-
-.theme-row li:nth-child(2) .toon { color: #ff6fb4; }
-.theme-row li:nth-child(3) .toon { color: var(--green); }
-.theme-row li:nth-child(4) .toon { color: #9fe0ff; }
-.theme-row li:nth-child(5) .toon { color: #5fd4ff; }
-.theme-row li:nth-child(6) .toon { color: #b5f03c; }
 
 .theme-row small {
   padding: 3px 10px;
@@ -582,14 +577,6 @@ h3 {
   font-weight: 700;
 }
 
-.split-copy h2.winter {
-  color: #9fe0ff;
-}
-
-.split-copy h2.ipad {
-  color: var(--orange);
-}
-
 .stack {
   position: relative;
   padding-bottom: 60px;
@@ -609,11 +596,7 @@ h3 {
 
 .video-section {
   padding: 110px 0;
-  background: linear-gradient(180deg, #e8f6ff, var(--paper));
-}
-
-.video-section h2 {
-  color: var(--green);
+  padding-bottom: 20px;
 }
 
 .light-link,
@@ -719,12 +702,8 @@ h3 {
 }
 
 .trust-card.privacy {
-  border: 6px solid #8ccaf5;
+  border-color: var(--sky-mid);
   background: var(--cloud);
-}
-
-.trust-card.privacy h2 {
-  color: #5fd4ff;
 }
 
 .trust-card.privacy p {
@@ -874,8 +853,8 @@ footer {
 
 .legal-main h1 {
   margin-bottom: 26px;
-  font-size: clamp(2.2rem, 6vw, 3.8rem);
-  color: var(--lilac);
+  font-size: clamp(2.2rem, 6vw, 3.2rem);
+  color: var(--ink);
 }
 
 .legal-main h2 {
@@ -916,6 +895,15 @@ footer {
 }
 
 @media (max-width: 980px) {
+  .sky {
+    background:
+      radial-gradient(ellipse 90px 44px at 12% calc(100% - 14px), var(--cloud) 98%, transparent),
+      radial-gradient(ellipse 70px 58px at 34% calc(100% - 4px), var(--cloud) 98%, transparent),
+      radial-gradient(ellipse 110px 48px at 66% calc(100% - 8px), var(--cloud) 98%, transparent),
+      radial-gradient(ellipse 80px 62px at 92% calc(100% - 2px), var(--cloud) 98%, transparent),
+      linear-gradient(180deg, var(--sky-top) 0%, var(--sky-mid) 55%, var(--sky-low) 100%);
+  }
+
   .site-header nav a:not(.nav-cta) {
     display: none;
   }
@@ -926,6 +914,10 @@ footer {
   .section-heading,
   .trust-section {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .section-heading {
+    gap: 0;
   }
 
   .split.reverse .split-copy {
@@ -1016,9 +1008,12 @@ footer {
   }
 
   .section,
-  .video-section,
   .parents-section {
     padding: 80px 0;
+  }
+
+  .video-section {
+    padding: 80px 0 0;
   }
 
   .trust-card {

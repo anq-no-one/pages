@@ -1,17 +1,17 @@
 ---
 layout: legal
 kids_games: true
-title: "Baby Games for Kids: Piks Privacy Policy"
-description: How Baby Games for Kids: Piks handles data.
+title: "Piks Games Privacy Policy"
+description: How Piks Games handles data.
 ---
 
-# Baby Games for Kids: Piks Privacy Policy
+# Piks Games Privacy Policy
 
 Effective December 20, 2026.
 
 ## The app
 
-Baby Games for Kids: Piks does not collect personal data or require an account. The app has no ads, no tracking, and no third-party analytics or advertising SDK.
+Piks Games does not collect personal data or require an account. The app has no ads, no tracking, and no third-party analytics or advertising SDK.
 
 The app saves game progress and preferences on your device. You can remove this local data by deleting the app. Games can be played offline.
 

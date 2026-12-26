@@ -1,11 +1,11 @@
 ---
 layout: legal
 piano: true
-title: Baby Piano support
+title: Piks Piano support
 permalink: /piano-support
 ---
 
-# Baby Piano support
+# Piks Piano support
 
 ## Play an instrument
 
@@ -23,4 +23,4 @@ In **Parent settings**, select **Unlock all** to see the offers. Choose **Fallin
 
 Email [Piks support](mailto:anq.no.one@gmail.com). Include the device model, the app version, and the steps that led to the problem. An adult can contact us on a child's behalf.
 
-[Baby Piano privacy policy]({{ '/piano-privacy' | relative_url }})
+[Piks Piano privacy policy]({{ '/piano-privacy' | relative_url }})

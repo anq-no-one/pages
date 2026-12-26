@@ -1,21 +1,26 @@
 {% if page.piano %}
   {% assign app_home = '/piano' %}
+  {% assign app_name = 'Piks Piano' %}
   {% assign link_prefix = '/piano-' %}
   {% assign icon = '/assets/piano-icon.png' %}
 {% elsif page.flight %}
   {% assign app_home = '/flight' %}
+  {% assign app_name = 'Piks Flight' %}
   {% assign link_prefix = '/flight-' %}
   {% assign icon = '/assets/flight/icon.webp' %}
 {% elsif page.cooking %}
   {% assign app_home = '/cooking' %}
+  {% assign app_name = 'Piks Cooking' %}
   {% assign link_prefix = '/cooking-' %}
   {% assign icon = '/assets/cooking/icon.webp' %}
 {% elsif page.kids_games %}
   {% assign app_home = '/kids-games' %}
+  {% assign app_name = 'Piks Games' %}
   {% assign link_prefix = '/kids-games-' %}
   {% assign icon = '/assets/kids-games/icon.webp' %}
 {% else %}
   {% assign app_home = '/coloring' %}
+  {% assign app_name = 'Piks Coloring' %}
   {% assign link_prefix = '/' %}
   {% assign icon = '/assets/app-icon-piks.jpg' %}
 {% endif %}
@@ -24,26 +29,26 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>{{ page.title }}{% if page.kids_games != true and page.piano != true and page.flight != true and page.cooking != true %} — Kids Coloring Book Games: Piks{% endif %}</title>
+    <title>{{ page.title }}{% if page.kids_games != true and page.piano != true and page.flight != true and page.cooking != true %} — Piks Coloring{% endif %}</title>
     <meta name="description" content="{{ page.description | default: page.title }}">
     <meta name="theme-color" content="#3f8fd9">
-    <link rel="icon" type="image/jpeg" sizes="100x100" href="{{ '/assets/favicon-piks.jpg' | relative_url }}">
+    <link rel="icon" href="{{ icon | relative_url }}">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@600;700;800;900&display=swap">
-    <link rel="stylesheet" href="{{ '/assets/styles.css' | relative_url }}?v=7">
-    <link rel="stylesheet" href="{{ '/assets/piks.css' | relative_url }}?v=1">
-    <link rel="stylesheet" href="{{ '/assets/clay.css' | relative_url }}?v=1">
+    <link rel="stylesheet" href="{{ '/assets/styles.css' | relative_url }}?v=8">
+    <link rel="stylesheet" href="{{ '/assets/piks.css' | relative_url }}?v=2">
+    <link rel="stylesheet" href="{{ '/assets/clay.css' | relative_url }}?v=2">
   </head>
-  <body class="legal-page{% if page.piano %} theme-piano{% elsif page.kids_games %} theme-games{% endif %}">
+  <body class="legal-page{% if page.piano %} theme-piano{% elsif page.kids_games %} theme-games{% elsif page.flight %} theme-flight{% elsif page.cooking %} theme-cooking{% endif %}">
     <a class="skip-link" href="#main">Skip to content</a>
     <div class="sky legal-top">
       <header class="legal-header">
-        <a class="brand" href="{{ app_home | relative_url }}" aria-label="Back to Piks home">
+        <a class="brand" href="{{ app_home | relative_url }}" aria-label="{{ app_name }} home">
           <img src="{{ icon | relative_url }}" width="42" height="42" alt="">
-          <span>Piks</span>
+          <span>{{ app_name }}</span>
         </a>
-        <a class="pill" href="{{ app_home | relative_url }}">Back to home</a>
+        <a class="pill" href="{{ app_home | relative_url }}">About the app</a>
       </header>
     </div>
     <main id="main" class="legal-main">
@@ -59,7 +64,8 @@
       {% else %}
       <a href="{{ link_prefix | append: 'terms' | relative_url }}">Terms</a>
       {% endif %} ·
-      <a href="{{ link_prefix | append: 'support' | relative_url }}">Support</a>
+      <a href="{{ link_prefix | append: 'support' | relative_url }}">Support</a> ·
+      <a href="{{ '/' | relative_url }}">All Piks apps</a>
     </footer>
   </body>
 </html>

@@ -1,0 +1,32 @@
+{% assign app = site.data.apps | where: "key", include.app | first %}
+{% include family.html app=include.app %}
+{% assign app = site.data.apps | where: "key", include.app | first %}
+<section class="sky final-cta" aria-labelledby="cta-title">
+  <span class="drift a" aria-hidden="true"></span>
+  <span class="drift b" aria-hidden="true"></span>
+  <div class="section-shell">
+    <img class="icon" src="{{ app.icon | relative_url }}" width="120" height="120" loading="lazy" alt="">
+    <h2 id="cta-title">{{ include.title }}</h2>
+    <p>{{ include.text }}</p>
+    {% include store.html app=include.app %}
+  </div>
+</section>
+
+<footer>
+  <div class="section-shell footer-inner">
+    <div class="footer-brand">
+      <img src="{{ app.icon | relative_url }}" width="40" height="40" loading="lazy" alt="">
+      <div>
+        <strong>{{ app.name }}</strong>
+        <span>Part of the <a href="{{ '/' | relative_url }}">Piks family</a> of apps.</span>
+      </div>
+    </div>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="{{ include.legal | append: 'privacy' | relative_url }}">Privacy</a>
+      <a href="{% if include.app == 'piano' %}https://www.apple.com/legal/internet-services/itunes/dev/stdeula/{% else %}{{ include.legal | append: 'terms' | relative_url }}{% endif %}">Terms</a>
+      <a href="{{ include.legal | append: 'support' | relative_url }}">Support</a>
+      <a href="{{ '/' | relative_url }}">All Piks apps</a>
+    </nav>
+    <p>© 2026 Andrii Drobiazko</p>
+  </div>
+</footer>

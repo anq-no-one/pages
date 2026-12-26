@@ -85,4 +85,47 @@
     place(progress);
   });
   place(0);
+
+  const flyer = document.querySelector(".flyer");
+  const spots = [{ x: 17, y: 72 }, { x: 50, y: 52 }, { x: 83, y: 66 }];
+  let cloud = 0;
+  flyer.addEventListener("click", () => {
+    const from = spots[cloud];
+    cloud = (cloud + 1) % spots.length;
+    const to = spots[cloud];
+    flyer.style.left = `${to.x}%`;
+    flyer.style.top = `${to.y}%`;
+    if (calm.matches) return;
+    flyer.classList.remove("flap");
+    void flyer.offsetWidth;
+    flyer.classList.add("flap");
+    flyer.animate([
+      { left: `${from.x}%`, top: `${from.y}%`, easing: "ease-out" },
+      { left: `${(from.x + to.x) / 2}%`, top: `${Math.min(from.y, to.y) - 14}%`, easing: "ease-in" },
+      { left: `${to.x}%`, top: `${to.y}%` },
+    ], { duration: 800 });
+  });
+
+  const toppings = {
+    tomato: '<circle r="13" fill="#E5482D"/><circle r="9.5" fill="#F47A5B"/><g fill="#FFE9B0"><ellipse cy="-5" rx="1.6" ry="2.6"/><ellipse cx="-4.6" cy="3" rx="1.6" ry="2.6"/><ellipse cx="4.6" cy="3" rx="1.6" ry="2.6"/></g>',
+    olive: '<circle r="9.5" fill="#3E4A2B"/><circle r="4" fill="#FFE08A"/>',
+    basil: '<path d="M0-13C10-7 10 6 0 13-10 6-10-7 0-13z" fill="#4E9E45"/><path d="M0-9V10" stroke="#2F6E2B" stroke-width="1.6" stroke-linecap="round"/>',
+    mushroom: '<path d="M-13 1C-13-15 13-15 13 1z" fill="#C79A6B"/><path d="M-4.5 1h9l1.2 10h-11.4z" fill="#F6E8D3"/>',
+  };
+  const pizza = document.querySelector(".toppings");
+  let served = 0;
+  document.querySelectorAll(".top-btn").forEach((choice) => {
+    const shape = toppings[choice.dataset.topping];
+    choice.firstElementChild.innerHTML = shape;
+    choice.addEventListener("click", () => {
+      const angle = served * 2.4;
+      const radius = 58 * Math.sqrt(((served % 16) + 0.5) / 16);
+      served += 1;
+      const spotOnPizza = document.createElementNS("http://www.w3.org/2000/svg", "g");
+      spotOnPizza.setAttribute("transform", `translate(${100 + radius * Math.cos(angle)} ${100 + radius * Math.sin(angle)}) rotate(${(served * 47) % 360})`);
+      spotOnPizza.innerHTML = `<g class="topping">${shape}</g>`;
+      pizza.append(spotOnPizza);
+      if (pizza.children.length > 16) pizza.firstElementChild.remove();
+    });
+  });
 })();

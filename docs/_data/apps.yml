@@ -1,0 +1,56 @@
+# When an app goes live, set "live: true". The store buttons on every page appear by themselves.
+- key: coloring
+  name: Piks Coloring
+  store_name: Toddler & Kids Coloring Games
+  store_id: 6755656713
+  live: true
+  icon: /assets/app-icon-piks.jpg
+  shot: /assets/screens/canvas.webp
+  shot_alt: A princess picture half colored, with the palette and drawing tools
+  note: Ages 2–8 · Animals free
+  pitch: 300+ pictures, six drawing tools, puzzles and matching pairs.
+  video_alt: "Preview of Piks Coloring: a dinosaur, a princess and a butterfly get their colors, then a puzzle and matching pairs"
+- key: piano
+  name: Piks Piano
+  store_name: "Baby & Kids Piano: Music Games"
+  store_id: 6833555381
+  live: true
+  icon: /assets/piano-icon.png
+  shot: /assets/piano/keys-s.webp
+  shot_alt: A purple dino at a rainbow piano on a stage
+  note: Eight instruments free
+  pitch: Eight free instruments, falling notes, farm sounds and lullabies.
+  video_alt: "Preview of Piks Piano: animals play the piano, drums, guitar and flute, then the farm animals sing"
+- key: kids-games
+  name: Piks Games
+  store_name: "Toddler Games: Colors & Shapes"
+  store_id: 6837685142
+  live: true
+  icon: /assets/kids-games/icon.webp
+  shot: /assets/kids-games/screens/picnic-s.webp
+  shot_alt: Animals at a picnic table, each thinking of a snack
+  note: Ages 2–5 · Three games free
+  pitch: Feed animal friends, match shapes, sort colors and build a toy.
+  video_alt: "Preview of Piks Games: a raccoon in a bubble bath, a picnic, a toy workshop and sorting games"
+- key: flight
+  name: Piks Flight
+  store_name: "Kids Bird Game: Piks Flight"
+  store_id: 6850747689
+  live: false
+  icon: /assets/flight/icon.webp
+  shot: /assets/flight/forest.webp
+  shot_alt: The owl on a branch in the Forest world
+  note: Ages 3–5 · Forest world free
+  pitch: Fly with an owl from branch to branch through six worlds.
+  video_alt: "Preview of Piks Flight: the owl flaps, bounces and glides through six worlds and tries on hats"
+- key: cooking
+  name: Piks Cooking
+  store_name: "Piks Cooking: Kids Pizza Maker"
+  store_id: 6851060903
+  live: false
+  icon: /assets/cooking/icon.webp
+  shot: /assets/cooking/burger.webp
+  shot_alt: A tiger waits while the red panda chef helps to stack a burger
+  note: Ages 5 and under · Two kitchens free
+  pitch: Cook pizza, sundaes and sushi with a red panda chef.
+  video_alt: "Preview of Piks Cooking: chopping, flipping, spreading and stacking dishes for hungry animal guests"

@@ -1,17 +1,17 @@
 ---
 layout: legal
 piano: true
-title: Baby Piano privacy policy
+title: Piks Piano privacy policy
 permalink: /piano-privacy
 ---
 
-# Baby Piano privacy policy
+# Piks Piano privacy policy
 
-Baby Piano lets children play instruments and make music. Children can play without an account. The app does not show ads or track users, and it has no third-party analytics or advertising SDK.
+Piks Piano lets children play instruments and make music. Children can play without an account. The app does not show ads or track users, and it has no third-party analytics or advertising SDK.
 
 ## Settings on your device
 
-Parent settings and game preferences stay in the app's storage on your device. Baby Piano does not request microphone access or precise location.
+Parent settings and game preferences stay in the app's storage on your device. Piks Piano does not request microphone access or precise location.
 
 ## Anonymous usage counts
 

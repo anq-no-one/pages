@@ -1,33 +1,37 @@
+---
+---
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Piks Kids Apps — Coloring, Games and Piano</title>
-  <meta name="description" content="Calm, ad-free apps for little hands: color pictures, play preschool games and make music with Piks the owl.">
+  <title>Piks Kids Apps — Coloring, Piano, Games, Flight and Cooking</title>
+  <meta name="description" content="Calm, ad-free apps for little hands: color pictures, make music, play preschool games, fly with an owl and cook with a red panda.">
   <meta name="theme-color" content="#F28C38">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Piks Kids Apps">
-  <meta property="og:description" content="All aboard the Owl Express: color, play and make music. Calm, ad-free apps for little hands.">
+  <meta property="og:description" content="All aboard the Owl Express: color, make music, play, fly and cook. Calm, ad-free apps for little hands.">
   <meta property="og:url" content="https://anq-no-one.github.io/pages/">
-  <meta property="og:image" content="https://anq-no-one.github.io/pages/assets/clay/og.jpg">
+  <meta property="og:image" content="https://anq-no-one.github.io/pages/assets/clay/og.jpg?v=2">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Piks the clay owl driving a toy train with three wagons">
+  <meta property="og:image:alt" content="Piks the clay owl driving a toy train with five wagons">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://anq-no-one.github.io/pages/">
-  <link rel="icon" type="image/jpeg" sizes="100x100" href="./assets/favicon-piks.jpg">
+  <link rel="icon" type="image/jpeg" sizes="100x100" href="{{ '/assets/favicon-piks.jpg' | relative_url }}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@500;700;800&display=swap">
-  <link rel="stylesheet" href="./assets/hub.css?v=1">
-  <script src="./assets/hub.js?v=1" defer></script>
+  <link rel="stylesheet" href="{{ '/assets/hub.css' | relative_url }}?v=2">
+  <link rel="stylesheet" href="{{ '/assets/clips.css' | relative_url }}?v=1">
+  <script src="{{ '/assets/clips.js' | relative_url }}?v=1" defer></script>
+  <script src="{{ '/assets/hub.js' | relative_url }}?v=2" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="top">
-    <a class="logo" href="./" aria-label="Piks home">Piks</a>
+    <a class="logo" href="{{ '/' | relative_url }}" aria-label="Piks home">Piks</a>
     <nav aria-label="Primary">
       <a href="#stop1">Apps</a>
       <a href="#how">How it works</a>
@@ -37,19 +41,19 @@
   </header>
 
   <main id="main">
-    <img class="cloud c1" src="./assets/clay/cloud-big.webp" width="360" height="223" alt="" aria-hidden="true">
-    <img class="cloud c2" src="./assets/clay/cloud-small.webp" width="260" height="167" alt="" aria-hidden="true">
+    <img class="cloud c1" src="{{ '/assets/clay/cloud-big.webp' | relative_url }}" width="360" height="223" alt="" aria-hidden="true">
+    <img class="cloud c2" src="{{ '/assets/clay/cloud-small.webp' | relative_url }}" width="260" height="167" alt="" aria-hidden="true">
 
     <section class="hero">
       <p class="kicker">All aboard the Owl Express</p>
       <h1 class="title">Piks</h1>
-      <p class="sub">Three calm apps for little hands: color, play and make music.</p>
+      <p class="sub">Five calm apps for little hands: color, make music, play, fly and cook.</p>
       <div class="hero-actions">
         <a class="btn dark" href="#stop1">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v14m0 0-5-5m5 5 5-5"/></svg>
           Ride to the first stop
         </a>
-        <a class="btn light" href="https://apps.apple.com/app/apple-store/id6755656713?pt=128305345&amp;ct=piks-site&amp;mt=8">Get Piks Coloring</a>
+        <a class="btn light" href="{% include store-url.html app="coloring" %}">Get Piks Coloring</a>
       </div>
       <ul class="chips" aria-label="For every Piks app">
         <li>No ads</li>
@@ -59,29 +63,33 @@
     </section>
 
     <div class="scene">
-      <img class="hill h1" src="./assets/clay/tree-round.webp" width="240" height="298" alt="" aria-hidden="true">
-      <img class="hill h2" src="./assets/clay/tree-tall.webp" width="200" height="317" alt="" aria-hidden="true">
-      <img class="lamp" src="./assets/clay/lamp.webp" width="120" height="298" alt="" aria-hidden="true">
+      <img class="hill h1" src="{{ '/assets/clay/tree-round.webp' | relative_url }}" width="240" height="298" alt="" aria-hidden="true">
+      <img class="hill h2" src="{{ '/assets/clay/tree-tall.webp' | relative_url }}" width="200" height="317" alt="" aria-hidden="true">
+      <img class="lamp" src="{{ '/assets/clay/lamp.webp' | relative_url }}" width="120" height="298" alt="" aria-hidden="true">
       <div class="train-wrap">
         <div class="train">
-          <img class="loco" src="./assets/clay/loco.webp" width="560" height="483" alt="Piks the owl driving a clay toy train">
+          <img class="loco" src="{{ '/assets/clay/loco.webp' | relative_url }}" width="560" height="483" alt="Piks the owl driving a clay toy train">
           <span class="puff" aria-hidden="true"></span>
           <span class="puff p2" aria-hidden="true"></span>
-          <a class="wagon" href="#stop1" aria-label="Stop 1: Piks Coloring"><img src="./assets/clay/wagon-paint.webp" width="420" height="416" alt=""></a>
-          <a class="wagon" href="#stop2" aria-label="Stop 2: Piks Piano"><img src="./assets/clay/wagon-music.webp" width="420" height="406" alt=""></a>
-          <a class="wagon" href="#stop3" aria-label="Stop 3: Piks Games"><img src="./assets/clay/wagon-toys.webp" width="420" height="424" alt=""></a>
+          <a class="wagon" href="#stop1" aria-label="Stop 1: Piks Coloring"><img src="{{ '/assets/clay/wagon-paint.webp' | relative_url }}" width="420" height="416" alt=""></a>
+          <a class="wagon" href="#stop2" aria-label="Stop 2: Piks Piano"><img src="{{ '/assets/clay/wagon-music.webp' | relative_url }}" width="420" height="406" alt=""></a>
+          <a class="wagon" href="#stop3" aria-label="Stop 3: Piks Games"><img src="{{ '/assets/clay/wagon-toys.webp' | relative_url }}" width="420" height="424" alt=""></a>
+          <a class="wagon" href="#stop4" aria-label="Stop 4: Piks Flight"><img src="{{ '/assets/clay/wagon-sky.webp' | relative_url }}" width="420" height="446" alt=""></a>
+          <a class="wagon" href="#stop5" aria-label="Stop 5: Piks Cooking"><img src="{{ '/assets/clay/wagon-kitchen.webp' | relative_url }}" width="420" height="400" alt=""></a>
         </div>
       </div>
     </div>
     <div class="track" aria-hidden="true"></div>
 
     <section class="lineup" aria-labelledby="lineup-title">
-      <h2 id="lineup-title" class="rise">Three wagons, one family</h2>
+      <h2 id="lineup-title" class="rise">Five wagons, one family</h2>
       <p class="lead rise">Each wagon is its own app. Hop on at any stop, or ride the whole line.</p>
       <div class="tickets">
         <a href="#stop1" class="ticket pink"><span class="num">1</span><span><b>Piks Coloring</b>Paint Park</span></a>
         <a href="#stop2" class="ticket teal"><span class="num">2</span><span><b>Piks Piano</b>Melody Meadow</span></a>
         <a href="#stop3" class="ticket blue"><span class="num">3</span><span><b>Piks Games</b>Toy Town</span></a>
+        <a href="#stop4" class="ticket lilac"><span class="num">4</span><span><b>Piks Flight</b>Cloud Pier</span></a>
+        <a href="#stop5" class="ticket yellow"><span class="num">5</span><span><b>Piks Cooking</b>Tasty Corner</span></a>
       </div>
     </section>
 
@@ -89,7 +97,7 @@
       <div class="stop-copy rise">
         <span class="sign">Stop 1 · Paint Park</span>
         <div class="name">
-          <img src="./assets/app-icon-piks.jpg" width="84" height="84" alt="">
+          <img src="{{ '/assets/app-icon-piks.jpg' | relative_url }}" width="84" height="84" alt="">
           <h2 id="stop1-title">Piks Coloring</h2>
         </div>
         <p class="pitch">Choose a picture and color it with pencils, brushes, crayons or a tap. Jigsaw puzzles and matching pairs too.</p>
@@ -100,14 +108,14 @@
           <li>Animals free</li>
           <li>Works offline</li>
         </ul>
-        <div class="phone"><img src="./assets/screens/canvas.webp" width="1434" height="660" loading="lazy" alt="A princess picture half colored, with the palette and drawing tools"></div>
+        <div class="phone">{% include video.html app="coloring" %}</div>
         <div class="actions">
-          <a class="store" href="https://apps.apple.com/app/apple-store/id6755656713?pt=128305345&amp;ct=piks-site&amp;mt=8" aria-label="Download Piks Coloring on the App Store"><img src="./assets/app-store-badge.svg" width="150" height="50" alt=""></a>
-          <a class="more" href="./coloring">About the app →</a>
+          {% include store.html app="coloring" class="store" width=150 height=50 %}
+          <a class="more" href="{{ '/coloring' | relative_url }}">About the app →</a>
         </div>
       </div>
       <div class="stop-play">
-        <img class="host" src="./assets/clay/owl-paint.webp" width="400" height="552" loading="lazy" alt="Piks the owl holding a paintbrush">
+        <img class="host" src="{{ '/assets/clay/owl-paint.webp' | relative_url }}" width="400" height="552" loading="lazy" alt="Piks the owl holding a paintbrush">
         <div class="board">
           <svg class="flower" width="170" height="170" viewBox="0 0 150 150" role="img" aria-label="A flower to color in">
             <path class="stem" d="M10 132 C 50 110, 100 150, 140 120" fill="none" stroke="#F7C948" stroke-width="14" stroke-linecap="round"/>
@@ -138,7 +146,7 @@
       <div class="stop-copy rise">
         <span class="sign">Stop 2 · Melody Meadow</span>
         <div class="name">
-          <img src="./assets/piano-icon.png" width="84" height="84" alt="">
+          <img src="{{ '/assets/piano-icon.png' | relative_url }}" width="84" height="84" alt="">
           <h2 id="stop2-title">Piks Piano</h2>
         </div>
         <p class="pitch">Play a tune on the piano, try it on drums or bells, follow the falling notes and wind down with a lullaby.</p>
@@ -148,14 +156,14 @@
           <li>Farm sounds</li>
           <li>Lullabies</li>
         </ul>
-        <div class="phone"><img src="./assets/piano/keys-s.webp" width="760" height="350" loading="lazy" alt="A purple dino at a rainbow piano on a stage"></div>
+        <div class="phone">{% include video.html app="piano" %}</div>
         <div class="actions">
-          <a class="store" href="https://apps.apple.com/app/apple-store/id6833555381?pt=128305345&amp;ct=piks-site&amp;mt=8" aria-label="Download Piks Piano on the App Store"><img src="./assets/app-store-badge.svg" width="150" height="50" alt=""></a>
-          <a class="more" href="./piano">About the app →</a>
+          {% include store.html app="piano" class="store" width=150 height=50 %}
+          <a class="more" href="{{ '/piano' | relative_url }}">About the app →</a>
         </div>
       </div>
       <div class="stop-play">
-        <img class="host" src="./assets/clay/owl-music.webp" width="400" height="469" loading="lazy" alt="Piks the owl in a teal scarf, swaying to music">
+        <img class="host" src="{{ '/assets/clay/owl-music.webp' | relative_url }}" width="400" height="469" loading="lazy" alt="Piks the owl in a teal scarf, swaying to music">
         <div class="board">
           <div class="keys" role="group" aria-label="Toy piano">
             <button type="button" class="key" data-f="262" style="--k:#FFD6E4" aria-label="Play note C">C</button>
@@ -177,7 +185,7 @@
       <div class="stop-copy rise">
         <span class="sign">Stop 3 · Toy Town</span>
         <div class="name">
-          <img src="./assets/kids-games/icon.webp" width="84" height="84" alt="">
+          <img src="{{ '/assets/kids-games/icon.webp' | relative_url }}" width="84" height="84" alt="">
           <h2 id="stop3-title">Piks Games</h2>
         </div>
         <p class="pitch">Feed animal friends, match shapes, sort colors and build a toy one piece at a time.</p>
@@ -187,14 +195,14 @@
           <li>No account</li>
           <li>Works offline</li>
         </ul>
-        <div class="phone"><img src="./assets/kids-games/screens/workshop-s.webp" width="760" height="350" loading="lazy" alt="Beaver building a robot toy in the workshop"></div>
+        <div class="phone">{% include video.html app="kids-games" %}</div>
         <div class="actions">
-          <a class="store" href="https://apps.apple.com/app/apple-store/id6837685142?pt=128305345&amp;ct=piks-site&amp;mt=8" aria-label="Download Toddler Learning Games: Piks on the App Store"><img src="./assets/app-store-badge.svg" width="150" height="50" alt=""></a>
-          <a class="more" href="./kids-games">About the app →</a>
+          {% include store.html app="kids-games" class="store" width=150 height=50 %}
+          <a class="more" href="{{ '/kids-games' | relative_url }}">About the app →</a>
         </div>
       </div>
       <div class="stop-play">
-        <img class="host" src="./assets/clay/owl-toys.webp" width="400" height="568" loading="lazy" alt="Piks the owl hugging two toy blocks, a ball at its feet">
+        <img class="host" src="{{ '/assets/clay/owl-toys.webp' | relative_url }}" width="400" height="568" loading="lazy" alt="Piks the owl hugging two toy blocks, a ball at its feet">
         <div class="board">
           <div class="trail" data-trail>
             <span class="toy" role="slider" tabindex="0" aria-label="Toy ball on the bead trail" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></span>
@@ -204,11 +212,90 @@
       </div>
     </section>
 
+    <div class="dots" aria-hidden="true"></div>
+
+    <section id="stop4" class="stop lilac flip" aria-labelledby="stop4-title">
+      <div class="stop-copy rise">
+        <span class="sign">Stop 4 · Cloud Pier</span>
+        <div class="name">
+          <img src="{{ '/assets/flight/icon.webp' | relative_url }}" width="84" height="84" alt="">
+          <h2 id="stop4-title">Piks Flight</h2>
+        </div>
+        <p class="pitch">Tap to flap and hold to glide. The owl flies from branch to branch through six worlds, with no lives and no timer.</p>
+        <ul class="facts">
+          <li>Ages 3–5</li>
+          <li>72 levels</li>
+          <li>Forest world free</li>
+          <li>Works offline</li>
+        </ul>
+        <div class="phone">{% include video.html app="flight" %}</div>
+        <div class="actions">
+          {% include store.html app="flight" class="store" soon="soon" width=150 height=50 %}
+          <a class="more" href="{{ '/flight' | relative_url }}">About the app →</a>
+        </div>
+      </div>
+      <div class="stop-play">
+        <div class="board">
+          <div class="perches">
+            <img class="perch" src="{{ '/assets/clay/cloud-small.webp' | relative_url }}" width="260" height="167" loading="lazy" alt="">
+            <img class="perch" src="{{ '/assets/clay/cloud-small.webp' | relative_url }}" width="260" height="167" loading="lazy" alt="">
+            <img class="perch" src="{{ '/assets/clay/cloud-small.webp' | relative_url }}" width="260" height="167" loading="lazy" alt="">
+            <button type="button" class="flyer" aria-label="Fly to the next cloud"><img src="{{ '/assets/clay/owl-fly.webp' | relative_url }}" width="400" height="366" loading="lazy" alt=""></button>
+          </div>
+          <p class="hint">Tap the owl to fly to the next cloud</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="dots" aria-hidden="true"></div>
+
+    <section id="stop5" class="stop yellow" aria-labelledby="stop5-title">
+      <div class="stop-copy rise">
+        <span class="sign">Stop 5 · Tasty Corner</span>
+        <div class="name">
+          <img src="{{ '/assets/cooking/icon.webp' | relative_url }}" width="84" height="84" alt="">
+          <h2 id="stop5-title">Piks Cooking</h2>
+        </div>
+        <p class="pitch">Knead, spread, sprinkle and bake with a red panda chef. Then a hungry guest eats exactly what your child made.</p>
+        <ul class="facts">
+          <li>Ages 5 and under</li>
+          <li>98 recipes</li>
+          <li>2 kitchens free</li>
+          <li>Works offline</li>
+        </ul>
+        <div class="phone">{% include video.html app="cooking" %}</div>
+        <div class="actions">
+          {% include store.html app="cooking" class="store" soon="soon" width=150 height=50 %}
+          <a class="more" href="{{ '/cooking' | relative_url }}">About the app →</a>
+        </div>
+      </div>
+      <div class="stop-play">
+        <img class="host" src="{{ '/assets/clay/panda-chef.webp' | relative_url }}" width="400" height="489" loading="lazy" alt="A clay red panda chef with a wooden spoon">
+        <div class="board">
+          <svg class="pizza" width="190" height="190" viewBox="0 0 200 200" role="img" aria-label="A pizza to decorate">
+            <circle cx="100" cy="100" r="94" fill="#D98E3F"/>
+            <circle cx="100" cy="100" r="80" fill="#D9482B"/>
+            <circle cx="100" cy="100" r="74" fill="#FFE08A"/>
+            <g class="toppings"></g>
+          </svg>
+          <div class="swatches-box">
+            <div class="swatches" role="group" aria-label="Pizza toppings">
+              <button type="button" class="top-btn" data-topping="tomato" aria-label="Add a tomato"><svg viewBox="-16 -16 32 32" aria-hidden="true"></svg></button>
+              <button type="button" class="top-btn" data-topping="olive" aria-label="Add an olive"><svg viewBox="-16 -16 32 32" aria-hidden="true"></svg></button>
+              <button type="button" class="top-btn" data-topping="basil" aria-label="Add a basil leaf"><svg viewBox="-16 -16 32 32" aria-hidden="true"></svg></button>
+              <button type="button" class="top-btn" data-topping="mushroom" aria-label="Add a mushroom"><svg viewBox="-16 -16 32 32" aria-hidden="true"></svg></button>
+            </div>
+            <p class="hint">Tap to top the pizza</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section id="how" class="how" aria-labelledby="how-title">
       <h2 id="how-title" class="rise">How a ride works</h2>
       <ol>
-        <li class="card"><span class="step">1</span><h3>Pick a wagon</h3><p>Choose the app your child will enjoy first, or try all three.</p></li>
-        <li class="card"><span class="step">2</span><h3>Start free</h3><p>Every app opens with free play: Animals in Coloring, three games in Games, all eight instruments in Piano.</p></li>
+        <li class="card"><span class="step">1</span><h3>Pick a wagon</h3><p>Choose the app your child will enjoy first, or ride through all five.</p></li>
+        <li class="card"><span class="step">2</span><h3>Start free</h3><p>Every app opens with free play, from animal pictures to a whole pizzeria. One-time purchases open the rest.</p></li>
         <li class="card"><span class="step">3</span><h3>Hand it over</h3><p>Little hands play. Purchases and settings stay behind the parent gate.</p></li>
       </ol>
     </section>
@@ -217,14 +304,14 @@
       <h2 id="parents-title" class="rise">Safety checks before every trip</h2>
       <p class="lead rise">What parents can expect from Piks.</p>
       <div class="checks">
-        <div class="check pink"><img src="./assets/clay/icon-shield.webp" width="159" height="192" loading="lazy" alt=""><h3>No ads</h3><p>No third-party ads in any Piks app, so nothing pops up in the middle of play.</p></div>
-        <div class="check teal"><img src="./assets/clay/icon-lock.webp" width="137" height="192" loading="lazy" alt=""><h3>Parent gate</h3><p>Purchases and settings need a grown-up. One-time unlocks, never a subscription.</p></div>
-        <div class="check blue"><img src="./assets/clay/icon-plane.webp" width="192" height="137" loading="lazy" alt=""><h3>Ready to travel</h3><p>Coloring and Games play offline, for flights, car rides and waiting rooms.</p></div>
-        <div class="check yellow"><img src="./assets/clay/icon-heart.webp" width="192" height="170" loading="lazy" alt=""><h3>Made for little fingers</h3><p>Big buttons, no reading needed and gentle sounds.</p></div>
+        <div class="check pink"><img src="{{ '/assets/clay/icon-shield.webp' | relative_url }}" width="159" height="192" loading="lazy" alt=""><h3>No ads</h3><p>No third-party ads in any Piks app, so nothing pops up in the middle of play.</p></div>
+        <div class="check teal"><img src="{{ '/assets/clay/icon-lock.webp' | relative_url }}" width="137" height="192" loading="lazy" alt=""><h3>Parent gate</h3><p>Purchases and settings need a grown-up. One-time unlocks, never a subscription.</p></div>
+        <div class="check blue"><img src="{{ '/assets/clay/icon-plane.webp' | relative_url }}" width="192" height="137" loading="lazy" alt=""><h3>Ready to travel</h3><p>Every app plays offline, for flights, car rides and waiting rooms.</p></div>
+        <div class="check yellow"><img src="{{ '/assets/clay/icon-heart.webp' | relative_url }}" width="192" height="170" loading="lazy" alt=""><h3>Made for little fingers</h3><p>Big buttons, no reading needed and gentle sounds.</p></div>
       </div>
       <div class="ask rise">
         <p><b>A question we didn't answer?</b> Write to us and a real person will reply.</p>
-        <a class="btn dark small" href="./support">Contact support</a>
+        <a class="btn dark small" href="{{ '/support' | relative_url }}">Contact support</a>
       </div>
     </section>
 
@@ -232,11 +319,11 @@
       <h2 id="faq-title" class="rise">Questions</h2>
       <details>
         <summary>Which ages are the apps for?<span class="plus" aria-hidden="true">+</span></summary>
-        <p>Piks Coloring is for ages 2–8 and Piks Games for ages 2–5. Piks Piano is made for a first taste of music.</p>
+        <p>Piks Coloring is for ages 2–8 and Piks Games for ages 2–5. Piks Flight is for ages 3–5, Piks Cooking for ages 5 and under, and Piks Piano is made for a first taste of music.</p>
       </details>
       <details>
         <summary>What is free?<span class="plus" aria-hidden="true">+</span></summary>
-        <p>Animal pictures in Coloring, three games in Games and all eight instruments in Piano. The rest opens with a one-time purchase in the parent area.</p>
+        <p>Animal pictures in Coloring, three games in Games, all eight instruments in Piano, the Forest world in Flight, and the pizzeria and ice cream kitchens in Cooking. The rest opens with a one-time purchase in the parent area.</p>
       </details>
       <details>
         <summary>How are purchases protected?<span class="plus" aria-hidden="true">+</span></summary>
@@ -244,7 +331,7 @@
       </details>
       <details>
         <summary>What data do the apps collect?<span class="plus" aria-hidden="true">+</span></summary>
-        <p>No names, accounts or ad identifiers. The apps send anonymous play counts that a parent can turn off. Read the details for <a href="./privacy">Coloring</a>, <a href="./kids-games-privacy">Games</a> and <a href="./piano-privacy">Piano</a>.</p>
+        <p>No names, accounts or ad identifiers. The apps send anonymous play counts that a parent can turn off. Read the details for <a href="{{ '/privacy' | relative_url }}">Coloring</a>, <a href="{{ '/piano-privacy' | relative_url }}">Piano</a>, <a href="{{ '/kids-games-privacy' | relative_url }}">Games</a>, <a href="{{ '/flight-privacy' | relative_url }}">Flight</a> and <a href="{{ '/cooking-privacy' | relative_url }}">Cooking</a>.</p>
       </details>
     </section>
   </main>
@@ -255,8 +342,8 @@
         <span class="logo">Piks</span>
         <p>Last stop. Calm apps for curious little minds.</p>
       </div>
-      <nav aria-label="Apps"><b>Apps</b><a href="./coloring">Piks Coloring</a><a href="./piano">Piks Piano</a><a href="./kids-games">Piks Games</a><a href="./flight">Piks Flight</a><a href="./cooking">Piks Cooking</a></nav>
-      <nav aria-label="Help"><b>Help</b><a href="./support">Support</a><a href="./privacy">Privacy</a><a href="https://www.youtube.com/@PiksKidsApps">Piks on YouTube</a></nav>
+      <nav aria-label="Apps"><b>Apps</b><a href="{{ '/coloring' | relative_url }}">Piks Coloring</a><a href="{{ '/piano' | relative_url }}">Piks Piano</a><a href="{{ '/kids-games' | relative_url }}">Piks Games</a><a href="{{ '/flight' | relative_url }}">Piks Flight</a><a href="{{ '/cooking' | relative_url }}">Piks Cooking</a></nav>
+      <nav aria-label="Help"><b>Help</b><a href="{{ '/support' | relative_url }}">Support</a><a href="{{ '/privacy' | relative_url }}">Privacy</a><a href="https://www.youtube.com/@PiksKidsApps">Piks on YouTube</a></nav>
     </div>
     <p class="copy">© 2026 Andrii Drobiazko</p>
   </footer>
