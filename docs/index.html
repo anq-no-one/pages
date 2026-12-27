@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@500;700;800&display=swap">
-  <link rel="stylesheet" href="{{ '/assets/hub.css' | relative_url }}?v=2">
+  <link rel="stylesheet" href="{{ '/assets/hub.css' | relative_url }}?v=3">
   <link rel="stylesheet" href="{{ '/assets/clips.css' | relative_url }}?v=1">
   <script src="{{ '/assets/clips.js' | relative_url }}?v=1" defer></script>
   <script src="{{ '/assets/hub.js' | relative_url }}?v=2" defer></script>
@@ -48,13 +48,14 @@
       <p class="kicker">All aboard the Owl Express</p>
       <h1 class="title">Piks</h1>
       <p class="sub">Five calm apps for little hands: color, make music, play, fly and cook.</p>
-      <div class="hero-actions">
-        <a class="btn dark" href="#stop1">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v14m0 0-5-5m5 5 5-5"/></svg>
-          Ride to the first stop
-        </a>
-        <a class="btn light" href="{% include store-url.html app="coloring" %}">Get Piks Coloring</a>
-      </div>
+      <ul class="shelf" aria-label="Download on the App Store">
+        {% assign ready = site.data.apps | where: "live", true %}{% for app in ready %}
+        <li><a href="{% include store-url.html app=app.key %}" aria-label="Download {{ app.name }} on the App Store">
+          <img src="{{ app.icon | relative_url }}" width="68" height="68" alt="">
+          <span class="shelf-name"><b>{{ app.name }}</b>{{ app.note }}</span>
+          <span class="get">Get</span>
+        </a></li>{% endfor %}
+      </ul>
       <ul class="chips" aria-label="For every Piks app">
         <li>No ads</li>
         <li>No subscriptions</li>
@@ -108,11 +109,11 @@
           <li>Animals free</li>
           <li>Works offline</li>
         </ul>
-        <div class="phone">{% include video.html app="coloring" %}</div>
         <div class="actions">
           {% include store.html app="coloring" class="store" width=150 height=50 %}
           <a class="more" href="{{ '/coloring' | relative_url }}">About the app →</a>
         </div>
+        <div class="phone">{% include video.html app="coloring" %}</div>
       </div>
       <div class="stop-play">
         <img class="host" src="{{ '/assets/clay/owl-paint.webp' | relative_url }}" width="400" height="552" loading="lazy" alt="Piks the owl holding a paintbrush">
@@ -156,11 +157,11 @@
           <li>Farm sounds</li>
           <li>Lullabies</li>
         </ul>
-        <div class="phone">{% include video.html app="piano" %}</div>
         <div class="actions">
           {% include store.html app="piano" class="store" width=150 height=50 %}
           <a class="more" href="{{ '/piano' | relative_url }}">About the app →</a>
         </div>
+        <div class="phone">{% include video.html app="piano" %}</div>
       </div>
       <div class="stop-play">
         <img class="host" src="{{ '/assets/clay/owl-music.webp' | relative_url }}" width="400" height="469" loading="lazy" alt="Piks the owl in a teal scarf, swaying to music">
@@ -195,11 +196,11 @@
           <li>No account</li>
           <li>Works offline</li>
         </ul>
-        <div class="phone">{% include video.html app="kids-games" %}</div>
         <div class="actions">
           {% include store.html app="kids-games" class="store" width=150 height=50 %}
           <a class="more" href="{{ '/kids-games' | relative_url }}">About the app →</a>
         </div>
+        <div class="phone">{% include video.html app="kids-games" %}</div>
       </div>
       <div class="stop-play">
         <img class="host" src="{{ '/assets/clay/owl-toys.webp' | relative_url }}" width="400" height="568" loading="lazy" alt="Piks the owl hugging two toy blocks, a ball at its feet">
@@ -228,11 +229,11 @@
           <li>Forest world free</li>
           <li>Works offline</li>
         </ul>
-        <div class="phone">{% include video.html app="flight" %}</div>
         <div class="actions">
           {% include store.html app="flight" class="store" soon="soon" width=150 height=50 %}
           <a class="more" href="{{ '/flight' | relative_url }}">About the app →</a>
         </div>
+        <div class="phone">{% include video.html app="flight" %}</div>
       </div>
       <div class="stop-play">
         <div class="board">
@@ -263,11 +264,11 @@
           <li>2 kitchens free</li>
           <li>Works offline</li>
         </ul>
-        <div class="phone">{% include video.html app="cooking" %}</div>
         <div class="actions">
           {% include store.html app="cooking" class="store" soon="soon" width=150 height=50 %}
           <a class="more" href="{{ '/cooking' | relative_url }}">About the app →</a>
         </div>
+        <div class="phone">{% include video.html app="cooking" %}</div>
       </div>
       <div class="stop-play">
         <img class="host" src="{{ '/assets/clay/panda-chef.webp' | relative_url }}" width="400" height="489" loading="lazy" alt="A clay red panda chef with a wooden spoon">
