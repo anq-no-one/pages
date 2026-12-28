@@ -7,7 +7,7 @@ permalink: /cooking-privacy
 
 # Piks Cooking privacy policy
 
-Effective December 23, 2026.
+Effective December 29, 2026.
 
 ## The app
 
@@ -17,7 +17,7 @@ The app saves game progress and preferences on your device. You can remove this 
 
 ## Anonymous usage counts
 
-The App Store version of the app counts how the game is used, so that we can make it better for children. The app counts only these events:
+The App Store version of the app counts how the game is used, so that we can make it better for children. The app counts these events, and from version 1.0.1 also those in "From version 1.0.1" below:
 
 - a recipe is started, played, finished or played again, with the total play time, the number of taps and coarse ranges for time, rounds and the wait before the first tap, and how it was left;
 - a round ends, with coarse ranges for its time and mistakes;
@@ -31,9 +31,9 @@ The App Store version of the app counts how the game is used, so that we can mak
 - the rating prompt is shown;
 - the screen with our other apps is opened, and an App Store page is shown from it.
 
-The app adds each event to a total in memory and sends only those totals to our own server on Cloudflare Workers. Each total has an event name from a fixed list, fixed values such as the kitchen or the recipe name, the app version, a count, and, for play events, the sum of play seconds and taps across all the plays it counts. The app sends no name, account, advertising identifier, device identifier, installation identifier, location, photo, voice, or precise time.
+The app adds each event to a total (in memory before version 1.0.1, in its own storage from version 1.0.1) and sends only those totals to our own server on Cloudflare Workers. Each total has an event name from a fixed list, fixed values such as the kitchen or the recipe name, the app version, a count, and, for play events, the sum of play seconds and taps across all the plays it counts. The app sends no name, account, advertising identifier, device identifier, installation identifier, location, photo, voice, or precise time.
 
-The server rejects all data that is not on the fixed list. It does not record IP addresses or network headers, sets no cookies, and keeps no request logs. It adds the totals up per app version and day and deletes them after 90 days. Once a day, it passes those daily totals to our analytics provider, [PostHog](https://posthog.com/privacy) (EU), without a person profile. We use the totals only to improve the games. We do not sell them or use them for advertising.
+The server rejects all data that is not on the fixed list. It does not record IP addresses or network headers, sets no cookies, and keeps no request logs. It adds the totals up per app version and day and deletes them after 90 days. Once a day, it passes those daily totals, except the totals by device type, language, time and online state from version 1.0.1, to our analytics provider, [PostHog](https://posthog.com/privacy) (EU), without a person profile. We use the totals only to improve the games. We do not sell them or use them for advertising.
 
 ## Steps counted once per device
 
@@ -42,6 +42,14 @@ The app keeps a small record in its own storage on the device: the day it was fi
 This record is not sent. When the device reaches a step for the first time, the app adds 1 to the daily total for that step, with the time since the first launch as a range (same day, next day, 2–7 days, 8–30 days, more than 30 days). When a purchase is made, the app adds 1 to a total with the number of sessions and the play time before it, both as coarse ranges. Some totals also carry that time range and whether all kitchens are unlocked. These are the same daily totals as above, with no identifier, so we cannot link one device's steps to each other or to a person.
 
 The record is deleted when the app is deleted.
+
+## From version 1.0.1
+
+- **Totals wait on the device.** The app saves its totals in its own storage until our server confirms that it has them. Each upload has a new random number. If the app has to repeat an upload, it sends the same number again, so that the server counts it once. The server keeps only a one-way hash of that number, for 90 days.
+- **More about play.** The app also counts: the cards that are shown and picked, with a coarse screen position; how a visit to a kitchen went (left at once, short, or longer), and whether it was the first try, one of the first ten, or a later one on this device; the first kitchen and the most played kitchen when the child comes back on another day; the time to the first kitchen; visits that stopped because the app closed unexpectedly; the kitchen played most before a purchase; and taps on Rate, Share and More Piks apps in the parent menu, and an App Store page of another Piks app that is shown.
+- **On the device.** To count this, the on-device record also holds, for each kitchen, the number of tries, the last day and the play time, and which kitchen was the first. This record is not sent. It stays on the device until the app is deleted, and the app keeps it up to date also when a parent turns the counts off.
+- **How the app is used in general.** Separate totals count play time by iPhone or iPad, by the first language set on the device, by part of the day, and by weekday or weekend, and count whether a session was online or offline. These totals stay on our own server and are deleted after 90 days. We do not pass them to PostHog or anyone else.
+- **How long we keep totals.** Our server deletes its totals after 90 days. PostHog and our own reports keep the other daily totals (play, app opens, parent gate, reminders, offer and purchase steps) longer. They contain no identifier.
 
 ## Turning counts off
 

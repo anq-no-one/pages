@@ -6,13 +6,21 @@ description: Privacy Policy for Kids Coloring Games 2–8.
 
 # Privacy Policy for Kids Coloring Games 2–8
 
-Last updated: December 20, 2026
+Last updated: December 29, 2026
 
 Kids Coloring Games 2–8 is designed for children and families. We limit data collection to what is needed to operate, secure, and improve the app. We do not sell personal information, show third-party advertising, or track children across apps or websites.
 
+## From version 2.3.13
+
+- **Totals wait on the device.** The app saves its totals in its own storage until our server confirms that it has them. Each upload has a new random number. If the app has to repeat an upload, it sends the same number again, so that the server counts it once. The server keeps only a one-way hash of that number, for 90 days.
+- **More about play.** The app also counts: the cards that are shown and picked, with a coarse screen position; how a visit to a picture or game went (left at once, short, or longer), and whether it was the first try, one of the first ten, or a later one on this device; which of coloring, Puzzle and Matching Pairs was the first and which was played most when the child comes back on another day; the time to the first picture or game; visits that stopped because the app closed unexpectedly; which of these three was played most before a purchase; and taps on Rate, Share and More Piks apps in the parent menu, and an App Store page of another Piks app that is shown.
+- **On the device.** To count this, the on-device record also holds the number of tries and the last day for each picture theme or game, the play time of coloring, Puzzle and Matching Pairs, and which of these three was the first. This record is not sent. It stays on the device until the app is deleted, and the app keeps it up to date also when a parent turns the counts off.
+- **How the app is used in general.** Separate totals count play time by iPhone or iPad, by the first language set on the device, by part of the day, and by weekday or weekend, and count whether a session was online or offline. These totals stay on our own server and are deleted after 90 days. We do not pass them to PostHog or anyone else.
+- **How long we keep totals.** Our server deletes its totals after 90 days. PostHog and our own reports keep the other daily totals (play, app opens, answers in the introduction such as the age group, parent gate, reminders, offer and purchase steps) longer. They contain no identifier.
+
 ## Version 2.3.9 and Later
 
-From version 2.3.9, the app no longer sends phone or tablet or the app's display language. It also counts:
+Versions 2.3.9 to 2.3.12 do not send phone or tablet or the app's display language. From version 2.3.9, the app also counts:
 - the launch intro is finished or skipped; the daily reminder is asked, allowed, refused or opened; the app is opened, from a reminder or not;
 - each step of the offer for Theme Packs and the Full Version: shown, Buy or Restore tapped, the parent gate opened, passed, failed or cancelled, whether the child tried to solve the gate, and the purchase or restore result;
 - the rating prompt is shown.
@@ -39,9 +47,9 @@ From version 2.3.6, the app also counts how children play, so we can see which p
 - a mistake or a pause of 20 seconds, and what the child did next;
 - the child moves from one picture or game to another, and the game that ends a session.
 
-The app adds each event to a total in memory and sends only those totals, about once a minute, to our own server on Cloudflare Workers. The server rejects any data outside a fixed list of event names and values, does not record IP addresses or network headers, sets no cookies and keeps no request logs. It adds the totals up per app version and day, deletes them after 90 days, and once a day passes those daily totals to our analytics provider, PostHog (EU), without any person profile.
+The app adds each event to a total (in memory before version 2.3.13, in its own storage from version 2.3.13) and sends only those totals, about once a minute, to our own server on Cloudflare Workers. The server rejects any data outside a fixed list of event names and values, does not record IP addresses or network headers, sets no cookies and keeps no request logs. It adds the totals up per app version and day, deletes them after 90 days, and once a day passes those daily totals, except the totals by device type, language, time and online state from version 2.3.13, to our analytics provider, PostHog (EU), without any person profile.
 
-Each total carries only names and values from the fixed list, the app version, a count, and, for play events, the sum of play seconds and strokes or moves across all the plays it counts. The counts are grouped only into coarse buckets: days since first launch (same day, next day, 2–7, 8–30, 31+), phone or tablet, the app's display language, and session length ranges. The first-launch day used for the "days since first launch" bucket stays on the device; only the bucket is sent. Version 2.1 sends no advertising identifier, device identifier, installation identifier, user account, name, location, photos, drawings or precise time, and it does not track children across apps or websites. Turning analytics off stops counting immediately and discards counts not yet sent.
+Each total carries only names and values from the fixed list, the app version, a count, and, for play events, the sum of play seconds and strokes or moves across all the plays it counts. Before version 2.3.9, the counts were grouped only into coarse buckets: days since first launch (same day, next day, 2–7, 8–30, 31+), phone or tablet, the app's display language, and session length ranges. The first-launch day used for the "days since first launch" bucket stays on the device; only the bucket is sent. Version 2.1 sends no advertising identifier, device identifier, installation identifier, user account, name, location, photos, drawings or precise time, and it does not track children across apps or websites. Turning analytics off stops counting immediately and discards counts not yet sent.
 
 ## Version 2.0
 
