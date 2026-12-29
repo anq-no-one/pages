@@ -54,3 +54,14 @@
   note: Ages 5 and under · Two kitchens free
   pitch: Cook pizza, sundaes and sushi with a red panda chef.
   video_alt: "Preview of Piks Cooking: chopping, flipping, spreading and stacking dishes for hungry animal guests"
+- key: numbers
+  name: Piks Numbers
+  store_name: "Piks Numbers: Tracing for Kids"
+  store_id: 6853118242
+  live: false
+  icon: /assets/numbers/icon.webp
+  shot: /assets/numbers/give.webp
+  shot_alt: A hippo asks for the right number of cookies
+  note: Ages 5 and under · Three houses free
+  pitch: Count, trace and match numbers with a raccoon house painter.
+  video_alt: "Preview of Piks Numbers: planting flowers, tracing numbers, giving food and hopping to paint a street of houses"
