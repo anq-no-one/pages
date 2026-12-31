@@ -34,15 +34,26 @@
   --shadow: 0 18px 50px rgba(40, 84, 24, 0.25);
 }
 
+.theme-builder {
+  --sky-top: #a35400;
+  --sky-mid: #e8a13a;
+  --sky-low: #fdeecb;
+  --blue: #8f4a00;
+  --accent-deep: #6b3600;
+  --shadow: 0 18px 50px rgba(110, 60, 0, 0.25);
+}
+
 .theme-flight .eyebrow.on-paper { background: #ddf4f8; }
 .theme-cooking .eyebrow.on-paper { background: #ffeadb; }
 .theme-words .eyebrow.on-paper { background: #dff0fb; }
 .theme-numbers .eyebrow.on-paper { background: #e6f5da; }
+.theme-builder .eyebrow.on-paper { background: #ffefcf; }
 
 .theme-flight .button { background: linear-gradient(180deg, #2ba3c0, #0d6f89); }
 .theme-cooking .button { background: linear-gradient(180deg, #e8703a, #b53f16); }
 .theme-words .button { background: linear-gradient(180deg, #2f8fd3, #1a639e); }
 .theme-numbers .button { background: linear-gradient(180deg, #5b9a40, #3b7527); }
+.theme-builder .button { background: linear-gradient(180deg, #c26a08, #8f4a00); }
 
 .theme-games {
   --sky-top: #1f9e8c;
