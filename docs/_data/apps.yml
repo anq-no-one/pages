@@ -126,3 +126,14 @@
   shot_alt: Animal patients in the rooms of the hospital
   note: Ages 5 and under · Two rooms free
   pitch: Help an elephant doctor care for animal patients in 12 rooms.
+- key: shapes
+  name: Piks Shapes
+  store_name: "Shapes for Toddlers: Toy Maker"
+  store_id: 6854644028
+  live: false
+  icon: /assets/shapes/icon.webp
+  shot: /assets/shapes/build.webp
+  shot_alt: A bear in a red apron next to a toy castle made of shapes
+  note: Ages 5 and under · Three toys free
+  pitch: Sort shapes, mix colors and build 24 toys with a bear.
+  video_alt: "Preview of Piks Shapes: sorting shapes, mixing colors and building a castle and a rocket"
