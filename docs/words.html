@@ -1,0 +1,187 @@
+---
+permalink: /words
+---
+{% assign shots = '/assets/words/' | relative_url %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Piks Words — First Words and Letters for Little Ones</title>
+  <meta name="description" content="144 first words, 96 little games and the whole alphabet with a parrot, for children 5 and under, with no ads, losing or timers.">
+  <meta name="theme-color" content="#1d6fb0">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Piks Words">
+  <meta property="og:description" content="First words and letters with a parrot. 96 little games, no ads.">
+  <meta property="og:url" content="https://anq-no-one.github.io/pages/words">
+  <meta property="og:image" content="https://anq-no-one.github.io/pages/assets/words/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A parrot next to a gift box and picture stickers">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://anq-no-one.github.io/pages/words">
+  <link rel="icon" href="{{ '/assets/words/icon.webp' | relative_url }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@600;700;800;900&display=swap">
+  <link rel="stylesheet" href="{{ '/assets/styles.css' | relative_url }}?v=8">
+  <link rel="stylesheet" href="{{ '/assets/piks.css' | relative_url }}?v=2">
+  <link rel="stylesheet" href="{{ '/assets/clay.css' | relative_url }}?v=2">
+  <link rel="stylesheet" href="{{ '/assets/clips.css' | relative_url }}?v=1">
+  <script src="{{ '/assets/clips.js' | relative_url }}?v=1" defer></script>
+  <script src="{{ '/assets/source.js' | relative_url }}?v=1" defer></script>
+  <script src="{{ '/assets/piks.js' | relative_url }}?v=2" defer></script>
+</head>
+<body class="theme-words">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="sky">
+      <img class="cloud-clay left" src="{{ '/assets/clay/cloud-big.webp' | relative_url }}" width="360" height="223" alt="" aria-hidden="true">
+      <img class="cloud-clay right" src="{{ '/assets/clay/cloud-small.webp' | relative_url }}" width="260" height="167" alt="" aria-hidden="true">
+    <span class="drift a" aria-hidden="true"></span>
+    <span class="drift b" aria-hidden="true"></span>
+    <span class="drift c" aria-hidden="true"></span>
+    <header class="site-header">
+      <a class="brand" href="{{ '/words' | relative_url }}" aria-label="Piks Words home">
+        <img src="{{ '/assets/words/icon.webp' | relative_url }}" width="46" height="46" alt="">
+        <span>Piks Words</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="#topics">The topics</a>
+        <a href="#play">For little ones</a>
+        <a class="nav-cta" href="{{ '/' | relative_url }}">All Piks apps</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero section-shell">
+        <div class="hero-copy">
+          <p class="eyebrow"><span aria-hidden="true">✦</span> For children 5 and under</p>
+          <h1>Tap, hear,<span class="line-two">say it.</span></h1>
+          <p class="hero-lede">
+            A parrot opens a big box of pictures: toys, fruit, animals, cars and more.
+            Every tap says the word. Nobody loses and nothing is timed.
+          </p>
+          <div class="hero-actions">
+            {% include store.html app="words" %}
+            <a class="text-link" href="#topics">See the topics <span aria-hidden="true">↓</span></a>
+          </div>
+          <ul class="quick-facts" aria-label="App highlights">
+            <li><strong>144</strong><span>first words</span></li>
+            <li><strong>8</strong><span>voice languages</span></li>
+            <li><strong>0</strong><span>ads</span></li>
+          </ul>
+        </div>
+
+        <div class="fan tall" data-tilt>
+          <div class="device phone">
+            <img src="{{ shots }}surprise.webp" width="600" height="1304" alt="A cow and a rooster next to a gift box that is still closed">
+            <span class="glare" aria-hidden="true"></span>
+          </div>
+          <div class="device phone">
+            <img src="{{ shots }}letters.webp" width="600" height="1304" alt="A big letter to trace with a marker">
+            <span class="glare" aria-hidden="true"></span>
+          </div>
+          <div class="device phone">
+            <img src="{{ shots }}topics.webp" width="600" height="1304" alt="The topics: toys, fruit, farm animals and vegetables">
+            <span class="glare" aria-hidden="true"></span>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <section class="promise-strip" aria-label="Parent-friendly benefits">
+    <p><span class="check" aria-hidden="true">✓</span> No ads, ever</p>
+    <p><span class="check" aria-hidden="true">✓</span> No account needed</p>
+    <p><span class="check" aria-hidden="true">✓</span> Works offline</p>
+    <p><span class="check" aria-hidden="true">✓</span> Parent-gated purchases</p>
+  </section>
+
+
+  <section id="topics" class="section section-shell" aria-labelledby="topics-title">
+    <div class="section-heading" data-reveal>
+      <div>
+        <p class="eyebrow on-paper"><span aria-hidden="true">✦</span> 12 topics and the alphabet</p>
+        <h2 id="topics-title">Eight games in every topic.</h2>
+      </div>
+      <p>Toys, Fruit and the first three letters are free. A single purchase opens everything else.</p>
+    </div>
+    <ul class="instrument-row" data-reveal>
+      <li><span aria-hidden="true">🎁</span>Open</li>
+      <li><span aria-hidden="true">🔍</span>Find</li>
+      <li><span aria-hidden="true">🌗</span>Match</li>
+      <li><span aria-hidden="true">🖍️</span>Color</li>
+      <li><span aria-hidden="true">🧩</span>Join</li>
+      <li><span aria-hidden="true">✏️</span>Trace</li>
+    </ul>
+  </section>
+
+  <section id="play" class="sky themes" aria-labelledby="play-title">
+    <div class="section-shell">
+      <div class="section-heading" data-reveal>
+        <div>
+          <p class="eyebrow"><span aria-hidden="true">✦</span> For little ones</p>
+          <h2 id="play-title">Calm play, no rush.</h2>
+        </div>
+        <p>Made for children 5 and under, on iPhone and iPad.</p>
+      </div>
+      <div class="mode-grid">
+        <article data-reveal>
+          <span aria-hidden="true">🦜</span>
+          <h3>One finger</h3>
+          <p>Tap, drag, color and trace. A friendly voice says each word.</p>
+        </article>
+        <article data-reveal>
+          <span aria-hidden="true">💛</span>
+          <h3>No losing, no timers</h3>
+          <p>Children play at their own pace.</p>
+        </article>
+        <article data-reveal>
+          <span aria-hidden="true">✈️</span>
+          <h3>Works offline</h3>
+          <p>Take it on a flight, a car ride or to a waiting room.</p>
+        </article>
+        <article data-reveal>
+          <span aria-hidden="true">🔒</span>
+          <h3>No surprises</h3>
+          <p>No ads, no subscription and no account.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-shell" aria-labelledby="ipad-title">
+    <div class="split reverse">
+      <div class="split-copy" data-reveal>
+        <p class="eyebrow on-paper"><span aria-hidden="true">▭</span> iPhone and iPad</p>
+        <h2 id="ipad-title" class="ipad">Every word becomes a sticker.</h2>
+        <p>Play on iPhone and iPad. The app works without an internet connection.</p>
+      </div>
+      <div data-reveal>
+        <div class="device phone">
+          <img src="{{ shots }}album.webp" width="600" height="1304" loading="lazy" alt="A sticker album with zoo animals">
+          <span class="glare" aria-hidden="true"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="trust-section section-shell" aria-label="Purchases, privacy and support">
+    <div class="trust-card privacy" data-reveal>
+      <p class="eyebrow on-paper"><span aria-hidden="true">◌</span> Clear for parents</p>
+      <h2>Free to start. One-time unlock.</h2>
+      <p>Two topics and three letters are free. One purchase opens the other ten topics and the whole alphabet, with Family Sharing and no subscription. Purchases need a grown-up.</p>
+      <a class="button" href="{{ '/words-privacy' | relative_url }}">Read the Privacy Policy</a>
+    </div>
+    <div class="trust-card support" data-reveal>
+      <p class="eyebrow"><span aria-hidden="true">✦</span> We’re here to help</p>
+      <h2>Questions? Talk to a human.</h2>
+      <p>Find quick answers or send us a message.</p>
+      <a class="button green" href="{{ '/words-support' | relative_url }}">Visit Support</a>
+    </div>
+  </section>
+
+  {% include ending.html app="words" legal="/words-" title="The parrot is waiting." text="Two topics are free. One purchase opens the other ten and the alphabet." %}
+</body>
+</html>
