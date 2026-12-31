@@ -85,3 +85,13 @@
   shot_alt: An excavator digs up treasure next to a beaver and a sheep
   note: Ages 5 and under · Three sites free
   pitch: Dig, lift, hammer and paint 12 buildings with a beaver.
+- key: dino
+  name: Piks Dino
+  store_name: "Dinosaur Games for Kids: Eggs"
+  store_id: 6854731188
+  live: false
+  icon: /assets/dino/icon.webp
+  shot: /assets/dino/island.webp
+  shot_alt: A baby Triceratops, a Brachiosaurus and a T-Rex on the island
+  note: Three babies free
+  pitch: Hatch 12 baby dinosaurs and play with their funny powers.
