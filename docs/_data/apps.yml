@@ -75,3 +75,13 @@
   shot_alt: A parrot above the topics toys, fruit, farm and vegetables
   note: Ages 5 and under · Two topics free
   pitch: Hear and find first words and trace letters with a parrot.
+- key: builder
+  name: Piks Builder
+  store_name: "Construction Games: Kids Build"
+  store_id: 6854663619
+  live: false
+  icon: /assets/builder/icon.webp
+  shot: /assets/builder/dig.webp
+  shot_alt: An excavator digs up treasure next to a beaver and a sheep
+  note: Ages 5 and under · Three sites free
+  pitch: Dig, lift, hammer and paint 12 buildings with a beaver.
