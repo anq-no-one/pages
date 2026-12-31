@@ -95,3 +95,14 @@
   shot_alt: A baby Triceratops, a Brachiosaurus and a T-Rex on the island
   note: Three babies free
   pitch: Hatch 12 baby dinosaurs and play with their funny powers.
+- key: math
+  name: Piks Math
+  store_name: "First Grade Math Games: Piks"
+  store_id: 6854681788
+  live: false
+  icon: /assets/math/icon.webp
+  shot: /assets/math/balloon.webp
+  shot_alt: Balloons lift a basket above a sum
+  note: Ages 6 to 8 · Three rides free
+  pitch: Add, take away and balance at a funfair with a monkey.
+  video_alt: "Preview of Piks Math: tying balloons, bowling, balancing a seesaw and paying with coins at a funfair"

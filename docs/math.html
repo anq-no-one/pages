@@ -1,0 +1,187 @@
+---
+permalink: /math
+---
+{% assign shots = '/assets/math/' | relative_url %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Piks Math — A Math Funfair for First Graders</title>
+  <meta name="description" content="Open a funfair with a monkey: 12 rides and sums up to 20 for children 6 to 8, with no ads, losing or timers.">
+  <meta name="theme-color" content="#a8203a">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Piks Math">
+  <meta property="og:description" content="Open a funfair with a monkey. 12 rides, sums up to 20, no ads.">
+  <meta property="og:url" content="https://anq-no-one.github.io/pages/math">
+  <meta property="og:image" content="https://anq-no-one.github.io/pages/assets/math/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A monkey in front of a funfair with balloons and a Ferris wheel">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://anq-no-one.github.io/pages/math">
+  <link rel="icon" href="{{ '/assets/math/icon.webp' | relative_url }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@600;700;800;900&display=swap">
+  <link rel="stylesheet" href="{{ '/assets/styles.css' | relative_url }}?v=8">
+  <link rel="stylesheet" href="{{ '/assets/piks.css' | relative_url }}?v=2">
+  <link rel="stylesheet" href="{{ '/assets/clay.css' | relative_url }}?v=2">
+  <link rel="stylesheet" href="{{ '/assets/clips.css' | relative_url }}?v=1">
+  <script src="{{ '/assets/clips.js' | relative_url }}?v=1" defer></script>
+  <script src="{{ '/assets/source.js' | relative_url }}?v=1" defer></script>
+  <script src="{{ '/assets/piks.js' | relative_url }}?v=2" defer></script>
+</head>
+<body class="theme-math">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="sky">
+      <img class="cloud-clay left" src="{{ '/assets/clay/cloud-big.webp' | relative_url }}" width="360" height="223" alt="" aria-hidden="true">
+      <img class="cloud-clay right" src="{{ '/assets/clay/cloud-small.webp' | relative_url }}" width="260" height="167" alt="" aria-hidden="true">
+    <span class="drift a" aria-hidden="true"></span>
+    <span class="drift b" aria-hidden="true"></span>
+    <span class="drift c" aria-hidden="true"></span>
+    <header class="site-header">
+      <a class="brand" href="{{ '/math' | relative_url }}" aria-label="Piks Math home">
+        <img src="{{ '/assets/math/icon.webp' | relative_url }}" width="46" height="46" alt="">
+        <span>Piks Math</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="#rides">The rides</a>
+        <a href="#play">For first graders</a>
+        <a class="nav-cta" href="{{ '/' | relative_url }}">All Piks apps</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero section-shell">
+        <div class="hero-copy">
+          <p class="eyebrow"><span aria-hidden="true">✦</span> For children 6 to 8</p>
+          <h1>Solve the sum.<span class="line-two">Start the ride.</span></h1>
+          <p class="hero-lede">
+            A monkey has a grey funfair with 12 rides. Every right answer starts one of them.
+            Nobody loses and nothing is timed.
+          </p>
+          <div class="hero-actions">
+            {% include store.html app="math" %}
+            <a class="text-link" href="#watch">See it in action <span aria-hidden="true">↓</span></a>
+          </div>
+          <ul class="quick-facts" aria-label="App highlights">
+            <li><strong>12</strong><span>rides</span></li>
+            <li><strong>8</strong><span>voice languages</span></li>
+            <li><strong>0</strong><span>ads</span></li>
+          </ul>
+        </div>
+
+        <div class="fan" data-tilt>
+          <div class="device phone">
+            <img src="{{ shots }}shop.webp" width="1100" height="508" alt="A toy shop where a child pays with coins">
+            <span class="glare" aria-hidden="true"></span>
+          </div>
+          <div class="device phone">
+            <img src="{{ shots }}park.webp" width="1100" height="508" alt="A funfair with colored and grey rides">
+            <span class="glare" aria-hidden="true"></span>
+          </div>
+          <div class="device phone">
+            <img src="{{ shots }}balloon.webp" width="1100" height="508" alt="Balloons lift a basket above a sum">
+            <span class="glare" aria-hidden="true"></span>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <section class="promise-strip" aria-label="Parent-friendly benefits">
+    <p><span class="check" aria-hidden="true">✓</span> No ads, ever</p>
+    <p><span class="check" aria-hidden="true">✓</span> No account needed</p>
+    <p><span class="check" aria-hidden="true">✓</span> Works offline</p>
+    <p><span class="check" aria-hidden="true">✓</span> Parent-gated purchases</p>
+  </section>
+
+  {% include watch.html app="math" title="Add, balance, launch." text="From a sum to a flying balloon in a few seconds. Turn the sound on to hear the music." %}
+
+  <section id="rides" class="section section-shell" aria-labelledby="rides-title">
+    <div class="section-heading" data-reveal>
+      <div>
+        <p class="eyebrow on-paper"><span aria-hidden="true">✦</span> 12 rides, sums up to 20</p>
+        <h2 id="rides-title">Sums that you can touch.</h2>
+      </div>
+      <p>Three rides are free. A single purchase opens the other 9.</p>
+    </div>
+    <ul class="instrument-row" data-reveal>
+      <li><span aria-hidden="true">🎈</span>Add</li>
+      <li><span aria-hidden="true">🎳</span>Take away</li>
+      <li><span aria-hidden="true">⚖️</span>Balance</li>
+      <li><span aria-hidden="true">🎡</span>Make 10</li>
+      <li><span aria-hidden="true">🪙</span>Pay</li>
+    </ul>
+  </section>
+
+  <section id="play" class="sky themes" aria-labelledby="play-title">
+    <div class="section-shell">
+      <div class="section-heading" data-reveal>
+        <div>
+          <p class="eyebrow"><span aria-hidden="true">✦</span> For first graders</p>
+          <h2 id="play-title">Calm sums, no rush.</h2>
+        </div>
+        <p>Made for children 6 to 8 and for those who get ready for school, on iPhone and iPad.</p>
+      </div>
+      <div class="mode-grid">
+        <article data-reveal>
+          <span aria-hidden="true">🎈</span>
+          <h3>Things to count</h3>
+          <p>Balloons, melons, ducks and coins stand for the numbers. The voice reads each sum.</p>
+        </article>
+        <article data-reveal>
+          <span aria-hidden="true">💛</span>
+          <h3>No losing, no timers</h3>
+          <p>Children play at their own pace.</p>
+        </article>
+        <article data-reveal>
+          <span aria-hidden="true">✈️</span>
+          <h3>Works offline</h3>
+          <p>Take it on a flight, a car ride or to a waiting room.</p>
+        </article>
+        <article data-reveal>
+          <span aria-hidden="true">🔒</span>
+          <h3>No surprises</h3>
+          <p>No ads, no subscription and no account.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-shell" aria-labelledby="ipad-title">
+    <div class="split reverse">
+      <div class="split-copy" data-reveal>
+        <p class="eyebrow on-paper"><span aria-hidden="true">▭</span> iPhone and iPad</p>
+        <h2 id="ipad-title" class="ipad">The funfair fills with color.</h2>
+        <p>Play on iPhone and iPad. The app works without an internet connection.</p>
+      </div>
+      <div data-reveal>
+        <div class="device phone">
+          <img src="{{ shots }}fireworks.webp" width="1100" height="508" loading="lazy" alt="Fireworks above the funfair">
+          <span class="glare" aria-hidden="true"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="trust-section section-shell" aria-label="Purchases, privacy and support">
+    <div class="trust-card privacy" data-reveal>
+      <p class="eyebrow on-paper"><span aria-hidden="true">◌</span> Clear for parents</p>
+      <h2>Free to start. One-time unlock.</h2>
+      <p>The balloon, the frog and the bowling are free. One purchase opens the other 9 rides, with Family Sharing and no subscription. Purchases need a grown-up.</p>
+      <a class="button" href="{{ '/math-privacy' | relative_url }}">Read the Privacy Policy</a>
+    </div>
+    <div class="trust-card support" data-reveal>
+      <p class="eyebrow"><span aria-hidden="true">✦</span> We’re here to help</p>
+      <h2>Questions? Talk to a human.</h2>
+      <p>Find quick answers or send us a message.</p>
+      <a class="button green" href="{{ '/math-support' | relative_url }}">Visit Support</a>
+    </div>
+  </section>
+
+  {% include ending.html app="math" legal="/math-" title="The funfair is waiting." text="Three rides are free. One purchase opens the other 9." %}
+</body>
+</html>
