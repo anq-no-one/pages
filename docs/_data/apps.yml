@@ -106,3 +106,13 @@
   note: Ages 6 to 8 · Three rides free
   pitch: Add, take away and balance at a funfair with a monkey.
   video_alt: "Preview of Piks Math: tying balloons, bowling, balancing a seesaw and paying with coins at a funfair"
+- key: tales
+  name: Piks Tales
+  store_name: "Princess & Fairy Tale Games"
+  store_id: 6854681974
+  live: false
+  icon: /assets/tales/icon.webp
+  shot: /assets/tales/dance.webp
+  shot_alt: A princess bunny, a dragon and a cat dance in a palace
+  note: Ages 5 and under · Two tales free
+  pitch: Dress up, dance, cook and build with 15 fairy tale heroes.
