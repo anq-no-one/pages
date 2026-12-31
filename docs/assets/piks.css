@@ -61,6 +61,16 @@
   --shadow: 0 18px 50px rgba(74, 40, 112, 0.25);
 }
 
+.theme-doctor {
+  --sky-top: #1f7a86;
+  --sky-mid: #57b5bb;
+  --sky-low: #d8f3f0;
+  --blue: #1b707b;
+  --accent-deep: #12525b;
+  --shadow: 0 18px 50px rgba(14, 74, 84, 0.25);
+}
+
+.theme-doctor .eyebrow.on-paper { background: #dcf4f2; }
 .theme-flight .eyebrow.on-paper { background: #ddf4f8; }
 .theme-cooking .eyebrow.on-paper { background: #ffeadb; }
 .theme-words .eyebrow.on-paper { background: #dff0fb; }
@@ -69,6 +79,7 @@
 .theme-builder .eyebrow.on-paper { background: #ffefcf; }
 .theme-math .eyebrow.on-paper { background: #ffe6e6; }
 
+.theme-doctor .button { background: linear-gradient(180deg, #3795a0, #1b707b); }
 .theme-flight .button { background: linear-gradient(180deg, #2ba3c0, #0d6f89); }
 .theme-cooking .button { background: linear-gradient(180deg, #e8703a, #b53f16); }
 .theme-words .button { background: linear-gradient(180deg, #2f8fd3, #1a639e); }

@@ -116,3 +116,13 @@
   shot_alt: A princess bunny, a dragon and a cat dance in a palace
   note: Ages 5 and under · Two tales free
   pitch: Dress up, dance, cook and build with 15 fairy tale heroes.
+- key: doctor
+  name: Piks Doctor
+  store_name: "Animal Hospital Games for Kids"
+  store_id: 6854642886
+  live: false
+  icon: /assets/doctor/icon.webp
+  shot: /assets/doctor/hospital.webp
+  shot_alt: Animal patients in the rooms of the hospital
+  note: Ages 5 and under · Two rooms free
+  pitch: Help an elephant doctor care for animal patients in 12 rooms.
