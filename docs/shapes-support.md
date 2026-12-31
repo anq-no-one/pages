@@ -13,7 +13,7 @@ Choose a toy in the shop and help the bear to build it: sort shapes, mix colors,
 
 ## Open all toys
 
-Tap a locked toy to see the offer, or open the parent area and select **Unlock all toys**. It is a one-time purchase, not a subscription, and it works with Family Sharing. A grown-up completes the parent check before the purchase, then confirms it with Apple.
+Tap a locked toy to see the offer, or open the parent area and select **Unlock all**. It is a one-time purchase, not a subscription, and it works with Family Sharing. A grown-up completes the parent check before the purchase, then confirms it with Apple.
 
 ## Restore a purchase
 
