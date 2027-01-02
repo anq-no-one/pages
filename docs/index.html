@@ -6,11 +6,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Piks Kids Apps — Coloring, Piano, Games, Flight and Cooking</title>
-  <meta name="description" content="Calm, ad-free apps for little hands: color pictures, make music, play preschool games, fly with an owl and cook with a red panda.">
+  <meta name="description" content="Games for little kids. No ads, no subscription. Hand over the phone and let your child play. Every game works offline.">
   <meta name="theme-color" content="#F28C38">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Piks Kids Apps">
-  <meta property="og:description" content="All aboard the Owl Express: color, make music, play, fly and cook. Calm, ad-free apps for little hands.">
+  <meta property="og:description" content="Games for little kids. No ads, no subscription. Hand over the phone and let your child play. Every game works offline.">
   <meta property="og:url" content="https://anq-no-one.github.io/pages/">
   <meta property="og:image" content="https://anq-no-one.github.io/pages/assets/clay/og.jpg?v=2">
   <meta property="og:image:width" content="1200">
@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@500;700;800&display=swap">
-  <link rel="stylesheet" href="{{ '/assets/hub.css' | relative_url }}?v=3">
+  <link rel="stylesheet" href="{{ '/assets/hub.css' | relative_url }}?v=4">
   <link rel="stylesheet" href="{{ '/assets/clips.css' | relative_url }}?v=1">
   <script src="{{ '/assets/clips.js' | relative_url }}?v=1" defer></script>
   <script src="{{ '/assets/source.js' | relative_url }}?v=1" defer></script>
@@ -39,6 +39,7 @@
       <a href="#parents">Parents</a>
       <a href="#faq">FAQ</a>
     </nav>
+    <a class="btn cta small" href="#apps">Get a free app</a>
   </header>
 
   <main id="main">
@@ -46,10 +47,10 @@
     <img class="cloud c2" src="{{ '/assets/clay/cloud-small.webp' | relative_url }}" width="260" height="167" alt="" aria-hidden="true">
 
     <section class="hero">
-      <p class="kicker">All aboard the Owl Express</p>
-      <h1 class="title">Piks</h1>
-      <p class="sub">Five calm apps for little hands: color, make music, play, fly and cook.</p>
-      <ul class="shelf" aria-label="Download on the App Store">
+      <h1 class="title">Games for little kids. <span>No ads, no subscription.</span></h1>
+      <p class="sub">Hand over the phone and let your child play. Every game works offline.</p>
+      <a class="btn cta" href="#apps">Get a free app</a>
+      <ul id="apps" class="shelf" aria-label="Download on the App Store">
         {% assign ready = site.data.apps | where: "live", true %}{% for app in ready %}
         <li><a href="{% include store-url.html app=app.key %}" aria-label="Download {{ app.name }} on the App Store">
           <img src="{{ app.icon | relative_url }}" width="68" height="68" alt="">
@@ -82,6 +83,10 @@
       </div>
     </div>
     <div class="track" aria-hidden="true"></div>
+
+    <section class="problem">
+      <p>You start dinner, and two minutes later an ad asks your child to buy something. Not here.</p>
+    </section>
 
     <section class="lineup" aria-labelledby="lineup-title">
       <h2 id="lineup-title" class="rise">Five wagons, one family</h2>
@@ -296,9 +301,9 @@
     <section id="how" class="how" aria-labelledby="how-title">
       <h2 id="how-title" class="rise">How a ride works</h2>
       <ol>
-        <li class="card"><span class="step">1</span><h3>Pick a wagon</h3><p>Choose the app your child will enjoy first, or ride through all five.</p></li>
-        <li class="card"><span class="step">2</span><h3>Start free</h3><p>Every app opens with free play, from animal pictures to a whole pizzeria. One-time purchases open the rest.</p></li>
-        <li class="card"><span class="step">3</span><h3>Hand it over</h3><p>Little hands play. Purchases and settings stay behind the parent gate.</p></li>
+        <li class="card"><span class="step">1</span><h3>Download an app.</h3><p>Choose the one your child will enjoy first.</p></li>
+        <li class="card"><span class="step">2</span><h3>Play the free part.</h3><p>Every app opens with free play, from animal pictures to eight instruments.</p></li>
+        <li class="card"><span class="step">3</span><h3>Love it? Pay once.</h3><p>A one-time purchase behind the parent gate opens the rest.</p></li>
       </ol>
     </section>
 
@@ -342,7 +347,7 @@
     <div class="foot-in">
       <div class="foot-brand">
         <span class="logo">Piks</span>
-        <p>Last stop. Calm apps for curious little minds.</p>
+        <p>Last stop. Apps for curious little minds.</p>
       </div>
       <nav aria-label="Apps"><b>Apps</b><a href="{{ '/coloring' | relative_url }}">Piks Coloring</a><a href="{{ '/piano' | relative_url }}">Piks Piano</a><a href="{{ '/kids-games' | relative_url }}">Piks Games</a><a href="{{ '/flight' | relative_url }}">Piks Flight</a><a href="{{ '/cooking' | relative_url }}">Piks Cooking</a></nav>
       <nav aria-label="Help"><b>Help</b><a href="{{ '/support' | relative_url }}">Support</a><a href="{{ '/privacy' | relative_url }}">Privacy</a><a href="https://www.youtube.com/@PiksKidsApps">Piks on YouTube</a></nav>
